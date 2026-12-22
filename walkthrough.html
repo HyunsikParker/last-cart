@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Last Cart · The 16:00 van</title><style>
+:root{--ink:#142e31;--muted:#4d6464;--paper:#f7f6f0;--sheet:#fffefa;--line:#c7d0ca;--light:#e9eee8;--green:#006044;--pale:#def0e7;--rust:#913811;--warm:#fbebda;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--display:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.46 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+nav{max-width:1080px;margin:0 auto;padding:18px 4px;display:flex;flex-wrap:wrap;gap:20px}
+a{color:var(--green);font-weight:600;text-underline-offset:.2em}
+main{max-width:1080px;margin:auto;padding-bottom:40px}
+section{background:var(--sheet);margin:0 0 26px;break-inside:avoid}
+header{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px;background:var(--ink);color:white;padding:14px 4.2%}
+header strong{font:26px var(--display)}
+header span{font:15px var(--mono);word-spacing:.27em}
+article{padding:30px 4.2% 0}
+h1,h2,h3,p,blockquote{margin:0}
+h2{font:normal clamp(30px,4.1vw,46px)/1.06 var(--display);letter-spacing:-.027em;text-wrap:balance}
+.lead{ text-wrap:pretty;margin:10px 0 25px;color:var(--muted);max-width:80ch;font-size:19px}
+h3{font:600 16px/1.4 var(--mono);color:var(--green);margin:25px 0 9px}
+.tab{width:100%;overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:17px;text-align:left}
+th,td{padding:11px 15px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--light);font-size:15px;font-weight:550;color:#374d4c}
+.here{background:var(--pale);font-weight:600}
+.note{border-left:4px solid var(--green);padding:16px 22px;background:var(--paper);margin-top:20px}
+.note small{font:15px/1.5 var(--mono);color:var(--green)}
+blockquote{font:25px/1.32 var(--display);margin-top:7px;max-width:61ch;text-wrap:pretty}
+footer{margin:26px 4.2% 0;border-top:1px solid var(--line);padding:14px 0 20px;font:14px/1.45 var(--mono);color:var(--muted);overflow-wrap:anywhere}
+.message{border-left:4px solid var(--rust);padding:15px 22px;margin-top:19px;background:var(--warm)}
+.message strong{color:var(--rust)}
+code{font:16px var(--mono);overflow-wrap:anywhere}
+.after{margin-top:21px;max-width:85ch}
+@media(max-width:740px){nav{padding:14px 4%}main{width:100%}h3{font-size:14px}blockquote{font-size:22px}article{padding-top:24px}body,.lead{font-size:17px}th,td{font-size:15px;padding:10px}footer{font-size:12px}}
+@media print{nav{display:none}section{break-before:page}section:first-child{break-before:auto}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}th,td{padding:7px 10px;font-size:14px}header{color:var(--ink);background:none}.tab{overflow:visible}}
+</style></head>
+<body><nav aria-label="Run notes"><a href="#step1">Input</a><a href="#step2">Late edit</a><a href="#step3">Spark</a><a href="#step4">Replay</a><a href="#step5">Mistakes</a><a href="evidence/after/desk.html">Try the desk</a></nav>
+<main><h1 style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden">Last Cart: a measured practice run</h1><section id="step1">
+      <header><strong>Last Cart</strong><span>R4 / Incoming note / 01</span></header>
+      <article><h2>Which copy stays behind?</h2><p class="lead">The noon slip lists both copies for Lake. At 15:39 a reader cancels one of them. The van leaves at 16:00.</p><div class="tab"><table><thead><tr><th scope="col">Hold</th><th scope="col">Barcode</th><th scope="col">Title</th><th scope="col">Format</th><th scope="col">Original stop</th></tr></thead><tbody><tr class=""><td>H31</td><td>025174</td><td>Pines in Winter</td><td>Hardback</td><td>Lake</td></tr><tr class="here"><td>H32</td><td>025147</td><td>Pines in Winter</td><td>Large print</td><td>Lake</td></tr></tbody></table></div><div class="note"><small>15:39 / N21 / H32</small>
+          <blockquote>I was going to ask for Oak. Forget it, I bought my own. Please cancel the large print book.</blockquote></div><p class="after">H32 is the large print copy. Match the six digits on its barcode to the slip before you take it off the cart.</p></article>
+      <footer>Fictional cart · example/cart.json + example/latest.json</footer></section><section id="step2">
+      <header><strong>Last Cart</strong><span>R4 / SparkACEHarness / 02</span></header>
+      <article><h2>The old sheet is out of date</h2><p class="lead">N21 arrives between two steps: SparkACEHarness reads the notes, then asks to save the sheet.</p><div class="tab"><table><thead><tr><th scope="col">Input</th><th scope="col">Notes</th><th scope="col">SHA-256 prefix</th><th scope="col">State</th></tr></thead><tbody><tr class=""><td>notes.json</td><td>20</td><td>14c3cfdb5735</td><td>Prepared</td></tr><tr class="here"><td>notes.json</td><td>21</td><td>47802c2a8d6e</td><td>Changed during approval</td></tr></tbody></table></div><div class="message"><strong>SparkACEHarness: rejected.</strong>
+                 The input or execution contract changed while awaiting approval.</div><p class="after">Files written by this attempt:
+                 <b>0</b>. The original sheet in <code>before/</code> still lists H32 for Lake.
+                 The clerk needs a fresh sheet.</p></article>
+      <footer>evidence/receipts.json · rejected.events · dispatch.mjs</footer></section><section id="step3">
+      <header><strong>Last Cart</strong><span>R4 / Local model / 03</span></header>
+      <article><h2>Spark reads “cancel” despite the mention of Oak</h2><p class="lead">Spark sees the text of each note. The dispatch skill matches the reply to the hold and writes a fresh sheet.</p><div class="note"><small>15:39 / N21 / H32</small>
+          <blockquote>I was going to ask for Oak. Forget it, I bought my own. Please cancel the large print book.</blockquote></div><h3>Spark-X2.6-1.7B · Q4_K_M · CPU</h3><div class="tab"><table><thead><tr><th scope="col">Note</th><th scope="col">Text SHA-256</th><th scope="col">Spark</th><th scope="col">Input tokens</th><th scope="col">Output</th><th scope="col">Time</th></tr></thead><tbody><tr class=""><td>N01</td><td>4bbb00766b0a</td><td>ASK</td><td>164</td><td>6</td><td>1,262 ms</td></tr><tr class="here"><td>N21</td><td>862fc8bd37a8</td><td>CANCEL</td><td>174</td><td>8</td><td>1,339 ms</td></tr></tbody></table></div><h3>dispatch · after/pick.csv</h3><div class="tab"><table><thead><tr><th scope="col">Copy</th><th scope="col">Format</th><th scope="col">Earlier</th><th scope="col">Rebuilt</th><th scope="col">Next step</th></tr></thead><tbody><tr class=""><td>B-025174</td><td>Hardback</td><td>DESK</td><td>DESK</td><td>set aside</td></tr><tr class="here"><td>B-025147</td><td>Large print</td><td>ROUTE</td><td>PULL</td><td>read note first</td></tr></tbody></table></div></article>
+      <footer>evidence/trace.json + receipts.json · SparkACEHarness 9f77f678277b</footer></section><section id="step4">
+      <header><strong>Last Cart</strong><span>R4 / Verification / 04</span></header>
+      <article><h2>One hold changed out of 24</h2><p class="lead">H32 changed from the original route to a proposed pull. The other 23 records stayed the same.</p><div class="tab"><table><thead><tr><th scope="col">File</th><th scope="col">Measured SHA-256</th><th scope="col">Replay SHA-256</th><th scope="col">Full hash</th></tr></thead><tbody><tr class=""><td>desk.html</td><td>6a1692769e55</td><td>6a1692769e55</td><td>Match</td></tr><tr class=""><td>pick.csv</td><td>17179c1e128d</td><td>17179c1e128d</td><td>Match</td></tr><tr class=""><td>packet.json</td><td>20b475c3e418</td><td>20b475c3e418</td><td>Match</td></tr></tbody></table></div><p class="after">The replay used the saved labels. It made <b>no model calls</b> and checked six files
+       across the two snapshots, including each barcode and its original branch.</p>
+       <h3>The other copy</h3>
+       <p>The hardback, <code>025174</code>, still needs a decision.
+       N01 asked for Oak. Spark said ASK. The new note left that decision alone.</p></article>
+      <footer>prepare.py compare · final hash prefixes shown · full hashes in evidence/receipts.json</footer></section><section id="step5">
+      <header><strong>Last Cart</strong><span>R4 / Failure analysis / 05</span></header>
+      <article><h2>Two fewer wrong suggestions, four more referrals</h2><p class="lead">Spark missed 8 of 21 notes, including one interrupted response. The sheet flagged all eight for desk review. On N12, Spark said KEEP. The literal rules would have pulled the book.</p><div class="note"><small>14:09 / N12 / H37</small>
+          <blockquote>Please leave it where it is. Don&#x27;t cancel it!</blockquote></div><h3>Post-run comparison · 20 holds with notes</h3><div class="tab"><table><thead><tr><th scope="col">Source</th><th scope="col">Match</th><th scope="col">Wrong</th><th scope="col">Set aside</th></tr></thead><tbody><tr class=""><td>Literal rules</td><td>10</td><td>2</td><td>8</td></tr><tr class="here"><td>Local Spark</td><td>8</td><td>0</td><td>12</td></tr><tr class=""><td>Rules without N16</td><td>9</td><td>2</td><td>9</td></tr></tbody></table></div>
+        <div class="message"><strong>Why check every note?</strong>
+        Testing all five wrong labels for each note produced 25
+        wrong suggestions in 105 cases, including 11 wrong pulls. Check the note before removing a book.</div></article>
+      <footer>inspection.py · controlled label substitutions, not observed error rates</footer></section></main></body></html>

@@ -1,0 +1,98 @@
+[
+  {
+    "key": "T01",
+    "text": "I no longer want to borrow this."
+  },
+  {
+    "key": "T02",
+    "text": "Is Lake closed this afternoon?"
+  },
+  {
+    "key": "T03",
+    "text": "The pickup desk I have now is fine."
+  },
+  {
+    "key": "T04",
+    "text": "Can Oak have it ready for me?"
+  },
+  {
+    "key": "T05",
+    "text": "My meeting moved. Please have it waiting for me at Lake."
+  },
+  {
+    "key": "T06",
+    "text": "Could it go to Hill instead of Oak?"
+  },
+  {
+    "key": "T07",
+    "text": "You can take my name off the waiting list."
+  },
+  {
+    "key": "T08",
+    "text": "Would it cost anything to change branches?"
+  },
+  {
+    "key": "T09",
+    "text": "Don't move this to Hill. Leave the pickup point alone."
+  },
+  {
+    "key": "T10",
+    "text": "Please switch the pickup from Lake to Oak."
+  },
+  {
+    "key": "T11",
+    "text": "Put this aside for me at Lake please."
+  },
+  {
+    "key": "T12",
+    "text": "Hill is easier. Could you transfer it there?"
+  },
+  {
+    "key": "T13",
+    "text": "Cancel this request but keep my other books."
+  },
+  {
+    "key": "T14",
+    "text": "I might need a different location. Let me check."
+  },
+  {
+    "key": "T15",
+    "text": "I meant to keep the request, not cancel it. No changes."
+  },
+  {
+    "key": "T16",
+    "text": "Oak, please. I can't get to Lake this week."
+  },
+  {
+    "key": "T17",
+    "text": "I don't want Hill any more. Can you forward it to Lake?"
+  },
+  {
+    "key": "T18",
+    "text": "Kindly reroute this book to Hill."
+  },
+  {
+    "key": "T19",
+    "text": "I returned from holiday with my own copy, so release mine to someone else."
+  },
+  {
+    "key": "T20",
+    "text": "Can I have the audiobook rather than the printed book?"
+  },
+  {
+    "key": "T21",
+    "text": "This is a reminder to leave my current pickup as set."
+  },
+  {
+    "key": "T22",
+    "text": "Please put it on the truck bound for Oak."
+  },
+  {
+    "key": "T23",
+    "text": "I can only make the trip if it goes to Lake. Please move it there."
+  },
+  {
+    "key": "T24",
+    "text": "The Hill desk, please, not Lake."
+  }
+]

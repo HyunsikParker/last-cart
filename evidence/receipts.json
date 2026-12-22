@@ -1,0 +1,165 @@
+{
+  "initial": {
+    "status": "delivered",
+    "events": [
+      {
+        "step": "read",
+        "files": [
+          "cart.json"
+        ]
+      },
+      {
+        "step": "read",
+        "files": [
+          "notes.json"
+        ]
+      },
+      {
+        "step": "read",
+        "files": [
+          "votes.json"
+        ]
+      },
+      {
+        "step": "read",
+        "files": [
+          "template.html"
+        ]
+      },
+      {
+        "step": "write",
+        "files": [
+          "desk.html",
+          "pick.csv",
+          "packet.json"
+        ]
+      }
+    ],
+    "operation": "dispatch",
+    "inputs": {
+      "cart.json": "db6fed53ac2dd1ada45f7f372b115bebafa101e8710bed3a532633d4d99ed45a",
+      "notes.json": "14c3cfdb5735f5fca7680267967b05c51abd9d93f97688e93a74d56184ddded9",
+      "votes.json": "4987c176f9cd7a71801e3377457dd849736733fcbb477574f5fba0d1856f308c",
+      "template.html": "07d56e7fc838308c0c4f9986757d57743c8cb91159360030672512e36efb63a4"
+    },
+    "outputs": {
+      "desk.html": "d0f4961ce951c778a3cf1784680f7420df8510c5f10560b8eccec77241ccfb9b",
+      "pick.csv": "0198a29f9cbf2a79fc33ecb44a514c115a613bb862a2189cbcf7555be8cfdba8",
+      "packet.json": "6cd16760b6bd5aef456f5ca4db3b60b3c0e8f7f2e19e63410d66eb5637477e1e"
+    },
+    "executor": {
+      "operations.json": "4727b8c2afba73aed32309ed248eb3972c1758f2dde5b167f4af092ac877bf18",
+      "reconcile.py": "779a06eb18a1a67b923fd518730e3c00d2f2d2a73ed6e33b87542079e0ddef07",
+      "execute.py": "3dd7d8e2e7c4e91ccc5dfa19ea7cdd3baebbef6da26a5fd9b927ef0147fb8140",
+      "tabular.py": "46b1fa14cfcc20257a5f0805a4e175a71117bf7b69f268427ac4eadb779ad9c7"
+    },
+    "copies": 24,
+    "notes": 20,
+    "desk": 12,
+    "csvProblem": null
+  },
+  "rejected": {
+    "events": [
+      {
+        "step": "read",
+        "files": [
+          "cart.json"
+        ]
+      },
+      {
+        "step": "read",
+        "files": [
+          "notes.json"
+        ]
+      },
+      {
+        "step": "read",
+        "files": [
+          "votes.json"
+        ]
+      },
+      {
+        "step": "read",
+        "files": [
+          "template.html"
+        ]
+      },
+      {
+        "step": "write",
+        "files": [
+          "desk.html",
+          "pick.csv",
+          "packet.json"
+        ]
+      },
+      {
+        "step": "late note",
+        "key": "N21",
+        "before": "14c3cfdb5735f5fca7680267967b05c51abd9d93f97688e93a74d56184ddded9",
+        "after": "47802c2a8d6e2f387575d1e609b82278c7c76094d0f88a88b7c65b337b4f2553"
+      }
+    ],
+    "status": "rejected",
+    "error": "The input or execution contract changed while awaiting approval.",
+    "filesWritten": 0
+  },
+  "final": {
+    "status": "delivered",
+    "events": [
+      {
+        "step": "read",
+        "files": [
+          "cart.json"
+        ]
+      },
+      {
+        "step": "read",
+        "files": [
+          "notes.json"
+        ]
+      },
+      {
+        "step": "read",
+        "files": [
+          "votes.json"
+        ]
+      },
+      {
+        "step": "read",
+        "files": [
+          "template.html"
+        ]
+      },
+      {
+        "step": "write",
+        "files": [
+          "desk.html",
+          "pick.csv",
+          "packet.json"
+        ]
+      }
+    ],
+    "operation": "dispatch",
+    "inputs": {
+      "cart.json": "db6fed53ac2dd1ada45f7f372b115bebafa101e8710bed3a532633d4d99ed45a",
+      "notes.json": "47802c2a8d6e2f387575d1e609b82278c7c76094d0f88a88b7c65b337b4f2553",
+      "votes.json": "8a326b5c11ba7c2b0c4d58bc20db7ed115169e4c4c06b74bfaf4740f01e5578e",
+      "template.html": "07d56e7fc838308c0c4f9986757d57743c8cb91159360030672512e36efb63a4"
+    },
+    "outputs": {
+      "desk.html": "6a1692769e554bf5dd62935320b6ccf6e7952c7f413b73d9e52f553d95da461b",
+      "pick.csv": "17179c1e128d30db6bc2e02e91fabc0be0c88872c9149967227d2cca4d09aea8",
+      "packet.json": "20b475c3e41832693cd2c482ebe718863c5602fba44f35ed57c37c1a06a9baee"
+    },
+    "executor": {
+      "operations.json": "4727b8c2afba73aed32309ed248eb3972c1758f2dde5b167f4af092ac877bf18",
+      "reconcile.py": "779a06eb18a1a67b923fd518730e3c00d2f2d2a73ed6e33b87542079e0ddef07",
+      "execute.py": "3dd7d8e2e7c4e91ccc5dfa19ea7cdd3baebbef6da26a5fd9b927ef0147fb8140",
+      "tabular.py": "46b1fa14cfcc20257a5f0805a4e175a71117bf7b69f268427ac4eadb779ad9c7"
+    },
+    "copies": 24,
+    "notes": 21,
+    "desk": 12,
+    "csvProblem": null
+  }
+}

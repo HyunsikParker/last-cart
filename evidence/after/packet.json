@@ -1,0 +1,447 @@
+{
+  "route": "R4",
+  "from": "Central",
+  "loaded": "12:00",
+  "asOf": "15:40",
+  "departure": "16:00",
+  "stops": [
+    "Lake",
+    "Oak",
+    "Hill"
+  ],
+  "rows": [
+    {
+      "hold": "H31",
+      "barcode": "025174",
+      "title": "Pines in Winter",
+      "edition": "Hardback",
+      "bin": "Lake",
+      "kind": "DESK",
+      "to": null,
+      "reason": "The note leaves the pickup unresolved.",
+      "notes": [
+        {
+          "key": "N01",
+          "hold": "H31",
+          "at": "12:04",
+          "text": "Could you send this to Oak instead? I work next door now.",
+          "action": "ASK"
+        }
+      ]
+    },
+    {
+      "hold": "H32",
+      "barcode": "025147",
+      "title": "Pines in Winter",
+      "edition": "Large print",
+      "bin": "Lake",
+      "kind": "PULL",
+      "to": null,
+      "reason": "Check the cancellation before removing this copy.",
+      "notes": [
+        {
+          "key": "N21",
+          "hold": "H32",
+          "at": "15:39",
+          "text": "I was going to ask for Oak. Forget it, I bought my own. Please cancel the large print book.",
+          "edition": "Large print",
+          "action": "CANCEL"
+        }
+      ]
+    },
+    {
+      "hold": "H33",
+      "barcode": "318280",
+      "title": "Clay and Current",
+      "edition": "2nd ed.",
+      "bin": "Hill",
+      "kind": "DESK",
+      "to": null,
+      "reason": "The note leaves the pickup unresolved.",
+      "notes": [
+        {
+          "key": "N04",
+          "hold": "H33",
+          "at": "12:45",
+          "text": "The book is for my class. Could I collect it at the post office?",
+          "action": "ASK"
+        }
+      ]
+    },
+    {
+      "hold": "H34",
+      "barcode": "450209",
+      "title": "Orchids of the Jetty",
+      "edition": "Hardback",
+      "bin": "Oak",
+      "kind": "DESK",
+      "to": null,
+      "reason": "The note does not name the suggested branch.",
+      "notes": [
+        {
+          "key": "N07",
+          "hold": "H34",
+          "at": "13:09",
+          "text": "My stop on the bus is Hill these days. Please switch my pickup there.",
+          "action": "LAKE"
+        }
+      ]
+    },
+    {
+      "hold": "H35",
+      "barcode": "610872",
+      "title": "Paper Streets",
+      "edition": "Paperback",
+      "bin": "Hill",
+      "kind": "DESK",
+      "to": null,
+      "reason": "More than one message. Ask the desk to reconcile them.",
+      "notes": [
+        {
+          "key": "N11",
+          "hold": "H35",
+          "at": "14:00",
+          "text": "Send this to Lake, please.",
+          "action": "ASK"
+        },
+        {
+          "key": "N20",
+          "hold": "H35",
+          "at": "15:33",
+          "text": "I changed my mind. Take this off the list.",
+          "action": "CANCEL"
+        }
+      ]
+    },
+    {
+      "hold": "H36",
+      "barcode": "328174",
+      "title": "The Spare Chair",
+      "edition": "Audio CD",
+      "bin": "Oak",
+      "kind": "DESK",
+      "to": null,
+      "reason": "The requested format differs from the copy on this cart.",
+      "notes": [
+        {
+          "key": "N15",
+          "hold": "H36",
+          "at": "14:59",
+          "text": "Bring the hardback to Lake instead.",
+          "edition": "Hardback",
+          "action": "LAKE"
+        }
+      ]
+    },
+    {
+      "hold": "H37",
+      "barcode": "803275",
+      "title": "Only on a Tuesday",
+      "edition": "Hardback",
+      "bin": "Lake",
+      "kind": "KEEP",
+      "to": "Lake",
+      "reason": "Check that the original pickup still stands.",
+      "notes": [
+        {
+          "key": "N12",
+          "hold": "H37",
+          "at": "14:09",
+          "text": "Please leave it where it is. Don't cancel it!",
+          "action": "KEEP"
+        }
+      ]
+    },
+    {
+      "hold": "H38",
+      "barcode": "975903",
+      "title": "A Pass for the Ferry",
+      "edition": "Paperback",
+      "bin": "Hill",
+      "kind": "DESK",
+      "to": null,
+      "reason": "The run stopped here. Read the note at the desk.",
+      "notes": [
+        {
+          "key": "N16",
+          "hold": "H38",
+          "at": "15:03",
+          "text": "I want it at Oak. It's on my route home.",
+          "action": "UNREAD"
+        }
+      ]
+    },
+    {
+      "hold": "H39",
+      "barcode": "063110",
+      "title": "A Pass for the Ferry",
+      "edition": "Audio CD",
+      "bin": "Hill",
+      "kind": "DESK",
+      "to": null,
+      "reason": "The note leaves the pickup unresolved.",
+      "notes": [
+        {
+          "key": "N06",
+          "hold": "H39",
+          "at": "13:04",
+          "text": "Could you move it to Oak or Lake? I won't know which until tomorrow.",
+          "action": "ASK"
+        }
+      ]
+    },
+    {
+      "hold": "H40",
+      "barcode": "388170",
+      "title": "Paper Streets",
+      "edition": "Large print",
+      "bin": "Oak",
+      "kind": "DESK",
+      "to": null,
+      "reason": "The note leaves the pickup unresolved.",
+      "notes": [
+        {
+          "key": "N03",
+          "hold": "H40",
+          "at": "12:36",
+          "text": "I asked about Lake, but please leave this exactly as booked.",
+          "action": "ASK"
+        }
+      ]
+    },
+    {
+      "hold": "H41",
+      "barcode": "441002",
+      "title": "Out of Season",
+      "edition": "Bilingual",
+      "bin": "Lake",
+      "kind": "DESK",
+      "to": null,
+      "reason": "The note leaves the pickup unresolved.",
+      "notes": [
+        {
+          "key": "N17",
+          "hold": "H41",
+          "at": "15:13",
+          "text": "Is the library open on Sundays?",
+          "action": "ASK"
+        }
+      ]
+    },
+    {
+      "hold": "H42",
+      "barcode": "665107",
+      "title": "The Kite Atlas",
+      "edition": "Map pack",
+      "bin": "Hill",
+      "kind": "KEEP",
+      "to": "Hill",
+      "reason": "Check that the original pickup still stands.",
+      "notes": [
+        {
+          "key": "N19",
+          "hold": "H42",
+          "at": "15:32",
+          "text": "Keep the original reservation as it is, please.",
+          "action": "KEEP"
+        }
+      ]
+    },
+    {
+      "hold": "H43",
+      "barcode": "590206",
+      "title": "Night at the Weir",
+      "edition": "Paperback",
+      "bin": "Oak",
+      "kind": "KEEP",
+      "to": "Oak",
+      "reason": "Check that the original pickup still stands.",
+      "notes": [
+        {
+          "key": "N08",
+          "hold": "H43",
+          "at": "13:16",
+          "text": "No change to the pickup branch. I'll just be a day late.",
+          "action": "KEEP"
+        }
+      ]
+    },
+    {
+      "hold": "H44",
+      "barcode": "128810",
+      "title": "Four Quiet Stops",
+      "edition": "Hardback",
+      "bin": "Oak",
+      "kind": "DESK",
+      "to": null,
+      "reason": "The note leaves the pickup unresolved.",
+      "notes": [
+        {
+          "key": "N13",
+          "hold": "H44",
+          "at": "14:32",
+          "text": "I can only get to the Hill desk. Can they have my book?",
+          "action": "ASK"
+        }
+      ]
+    },
+    {
+      "hold": "H45",
+      "barcode": "541202",
+      "title": "Drawn From Memory",
+      "edition": "Workbook",
+      "bin": "Lake",
+      "kind": "DESK",
+      "to": null,
+      "reason": "Two branches appear in the note. Check which one applies.",
+      "notes": [
+        {
+          "key": "N18",
+          "hold": "H45",
+          "at": "15:17",
+          "text": "Don't send the workbook to Hill. I'd like to collect it at Oak.",
+          "action": "LAKE"
+        }
+      ]
+    },
+    {
+      "hold": "H46",
+      "barcode": "020513",
+      "title": "At the Kiln",
+      "edition": "1st ed.",
+      "bin": "Hill",
+      "kind": "DESK",
+      "to": null,
+      "reason": "The note leaves the pickup unresolved.",
+      "notes": [
+        {
+          "key": "N02",
+          "hold": "H46",
+          "at": "12:11",
+          "text": "My neighbour found me a copy. You can free this one up.",
+          "action": "ASK"
+        }
+      ]
+    },
+    {
+      "hold": "H47",
+      "barcode": "975931",
+      "title": "A Pass for the Ferry",
+      "edition": "Paperback",
+      "bin": "Oak",
+      "kind": "ROUTE",
+      "to": "Oak",
+      "reason": "No changes since the pull list.",
+      "notes": []
+    },
+    {
+      "hold": "H48",
+      "barcode": "441003",
+      "title": "Out of Season",
+      "edition": "Large print",
+      "bin": "Hill",
+      "kind": "ROUTE",
+      "to": "Hill",
+      "reason": "No changes since the pull list.",
+      "notes": []
+    },
+    {
+      "hold": "H49",
+      "barcode": "760215",
+      "title": "Canopy Index",
+      "edition": "Hardback",
+      "bin": "Oak",
+      "kind": "MOVE",
+      "to": "Lake",
+      "reason": "Check the new pickup branch against the note.",
+      "notes": [
+        {
+          "key": "N09",
+          "hold": "H49",
+          "at": "13:40",
+          "text": "Change the pickup to Lake, please.",
+          "action": "LAKE"
+        }
+      ]
+    },
+    {
+      "hold": "H50",
+      "barcode": "312098",
+      "title": "Mint Tea Almanac",
+      "edition": "Paperback",
+      "bin": "Lake",
+      "kind": "ROUTE",
+      "to": "Lake",
+      "reason": "No changes since the pull list.",
+      "notes": []
+    },
+    {
+      "hold": "H51",
+      "barcode": "800719",
+      "title": "When the Lock Turns",
+      "edition": "Hardback",
+      "bin": "Oak",
+      "kind": "PULL",
+      "to": null,
+      "reason": "Check the cancellation before removing this copy.",
+      "notes": [
+        {
+          "key": "N10",
+          "hold": "H51",
+          "at": "13:48",
+          "text": "Please cancel. I thought this was the audio version.",
+          "action": "CANCEL"
+        }
+      ]
+    },
+    {
+      "hold": "H52",
+      "barcode": "038790",
+      "title": "South Pier",
+      "edition": "Paperback",
+      "bin": "Lake",
+      "kind": "PULL",
+      "to": null,
+      "reason": "Check the cancellation before removing this copy.",
+      "notes": [
+        {
+          "key": "N05",
+          "hold": "H52",
+          "at": "12:46",
+          "text": "Won't need this one after all. Thanks.",
+          "action": "CANCEL"
+        }
+      ]
+    },
+    {
+      "hold": "H53",
+      "barcode": "610824",
+      "title": "Paper Streets",
+      "edition": "Paperback",
+      "bin": "Oak",
+      "kind": "PULL",
+      "to": null,
+      "reason": "Check the cancellation before removing this copy.",
+      "notes": [
+        {
+          "key": "N14",
+          "hold": "H53",
+          "at": "14:44",
+          "text": "Please drop the request for this title.",
+          "action": "CANCEL"
+        }
+      ]
+    },
+    {
+      "hold": "H54",
+      "barcode": "408193",
+      "title": "Walking to the Market",
+      "edition": "Paperback",
+      "bin": "Hill",
+      "kind": "ROUTE",
+      "to": "Hill",
+      "reason": "No changes since the pull list.",
+      "notes": []
+    }
+  ]
+}

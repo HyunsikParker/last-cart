@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#142e31">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Last Cart · Central library dispatch</title>
+<style>
+:root{--ink:#142e31;--muted:#4d6464;--paper:#f7f6f0;--sheet:#fffefa;--line:#c7d0ca;--light:#e9eee8;--green:#006044;--pale:#def0e7;--rust:#9e3c1b;--warm:#fbebda;--focus:#175ec1;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--display:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+button,input{color:inherit;font:inherit;min-width:0}
+input,button{border-radius:5px;border:1px solid var(--line);min-height:46px}
+input{padding:9px 11px;background:white;width:100%}
+input[type=search]{padding-inline:12px}
+button{display:inline-flex;align-items:center;justify-content:center;background:var(--sheet);font-weight:650;line-height:1.28;padding:10px 16px;cursor:pointer;gap:8px;touch-action:manipulation;transition:opacity .15s;flex-shrink:0}
+button.primary{background:var(--green);color:#fff;border-color:var(--green)}
+button:disabled{opacity:.9;color:var(--muted);background:var(--light);cursor:not-allowed}
+@media(hover:hover){button:not(:disabled):hover{background:var(--pale);border-color:var(--green);color:var(--green)}button.primary:not(:disabled):hover{background:var(--ink);color:white}}
+button:not(:disabled):active{background:var(--line)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+input:focus{border-color:var(--focus)}
+::selection{background:#ffe296;color:var(--ink)}
+p,h1,h2,h3,blockquote{margin:0}
+h1,h2,h3{text-wrap:balance}
+code,.mono{font-family:var(--mono)}
+small,.minor{font-size:14px;color:var(--muted)}
+.eyebrow{font:600 12px/1.35 var(--mono);letter-spacing:.09em;text-transform:uppercase}
+html{-webkit-tap-highlight-color:rgba(0,96,68,.17)}
+#list{scroll-margin-top:12px}
+@media(pointer:fine){html{overscroll-behavior:none}}
+.shell{max-width:1330px;margin:auto;padding-inline:clamp(16px,4vw,60px)}
+#jump{position:absolute;left:20px;top:-90px;background:var(--ink);color:white;padding:10px;z-index:3}
+#jump:focus{top:12px}
+header{background:var(--ink);color:#fff}
+.top{display:flex;align-items:center;gap:16px;min-height:68px;padding-block:11px;flex-wrap:wrap}
+.mark{display:flex;align-items:center;gap:11px;color:var(--paper)}
+.mark svg{width:33px;height:33px}
+.mark b{font:700 29px/1 var(--display);letter-spacing:-.055em}
+.top .minor{color:#d9e6e0}
+.top .eyebrow{color:#c3dfd3;margin-right:auto;border-left:1px solid #74938c;padding-left:18px}
+.top button{background:transparent;color:white;border-color:#859c97;min-height:44px;font-size:14px}
+main{padding-bottom:54px}
+.route{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:15px 26px;border-bottom:2px solid var(--ink);padding:31px 0 25px}
+.route h1{font-size:clamp(31px,3.5vw,46px);font-family:var(--display);font-weight:500;line-height:1.07;letter-spacing:-.042em}
+.route .eyebrow{color:var(--green);margin-bottom:7px}
+.stops{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.stops span{font-size:14px;font-weight:650}
+.stops span+span:before{content:"";display:inline-block;width:24px;border-top:1px solid #809690;vertical-align:middle;margin-right:10px}
+.reg{display:block;width:clamp(225px,24vw,325px);text-align:right}
+.reg strong{font:600 19px/1.4 var(--mono)}
+progress{display:block;width:100%;height:7px;margin:8px 0;background:#d9dfdb;border:0;appearance:none;accent-color:var(--green);overflow:hidden;border-radius:1px}
+progress::-webkit-progress-bar{background:#d9dfdb}
+progress::-webkit-progress-value{background:var(--green)}
+progress::-moz-progress-bar{background:var(--green)}
+.work{display:grid;grid-template-columns:minmax(300px, .88fr) minmax(0,1.55fr);gap:clamp(22px,3.2vw,42px);margin-top:26px;align-items:start}
+#reader{position:sticky;top:14px;min-width:0}
+.scanBox{background:var(--sheet);border:1px solid var(--line);border-top:5px solid var(--green);padding:clamp(16px,2vw,25px);box-shadow:0 3px 5px #173a3210}
+.scanBox h2,.listHead h2{font-size:22px;letter-spacing:-.035em}
+label{font-weight:650}
+.enter{display:flex;align-items:center;gap:8px;margin:14px 0 9px}
+.enter input{font:600 21px var(--mono);font-variant-numeric:tabular-nums;letter-spacing:.07em;height:49px}
+.enter button{min-height:49px;padding:10px 20px}
+#feedback{margin-top:8px;font-size:15px;overflow-wrap:anywhere}
+#feedback:not(:empty){padding:10px;background:var(--pale);border-left:3px solid var(--green)}
+#feedback.alert:not(:empty){color:var(--rust);background:var(--warm);border-color:var(--rust)}
+#focus{margin-top:18px;overflow-wrap:anywhere}
+#focus:empty{margin:0}
+.welcome{padding:18px 0 0;border-top:1px solid var(--line)}
+.welcome b{font-size:17px}
+.welcome p+p{margin-top:8px}
+.shelf{display:flex;gap:13px;align-items:center;margin:0 0 14px}
+.demo{font-size:14px;color:var(--green);margin-top:12px}
+.identity{font-weight:700;display:flex;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding:15px 0 5px}
+.identity code{font-size:19px}
+#focus h3{font:600 25px/1.18 var(--display);letter-spacing:-.025em}
+#focus .caption{margin:5px 0 12px;font-size:15px;color:var(--muted)}
+.note{padding:12px 15px;border-left:3px solid #849995;background:#f0f2ec;margin:10px 0}
+.note small{font-family:var(--mono);display:block;margin-bottom:4px}
+.note blockquote{line-height:1.46}
+.pred{margin-top:8px;color:var(--green);font-size:14px;font-weight:650}
+.advice{font-size:15px;margin-top:12px}
+.advice b{font-size:17px}
+.challenge{display:grid;gap:8px;margin-top:14px}
+.ledger{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin:14px 0}
+.ledger button{font-size:14px;padding-inline:12px;flex:auto}
+details{border-top:1px solid var(--line);padding-top:4px}
+summary{cursor:pointer;min-height:44px;padding-top:12px;font-weight:650;font-size:15px}
+details p{font-size:14px;color:var(--muted);margin-block:6px}
+.listHead{display:flex;align-items:center;gap:10px;justify-content:space-between;margin:1px 0 12px}
+.listHead h2{white-space:nowrap}
+.listHead div{width:min(100%,240px);min-width:0}
+.query{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.filters button{min-height:44px;gap:6px;padding:7px 13px;font-size:14px;border-radius:22px}
+.filters button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+#shelf{display:grid;gap:0;border-top:1px solid #879c94}
+.book{width:100%;display:grid;grid-template-columns:87px minmax(0,1fr) minmax(100px, .52fr);gap:12px;align-items:center;text-align:left;justify-items:start;padding:14px 10px 14px 5px;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;min-height:73px;font-size:16px;letter-spacing:0}
+.book .title{min-width:0;overflow-wrap:anywhere}
+.book[aria-current=true]{background:var(--pale);box-shadow:inset 3px 0 var(--green)}
+.book code{font-weight:620;letter-spacing:.018em;font-size:16px}
+.book small{display:block;font-weight:450;margin-top:4px}
+.book small:first-child{margin-top:0}
+.book .outcome{justify-self:end;text-align:right;overflow-wrap:anywhere}
+.outcome strong{font-size:15px;font-weight:680;display:block}
+.outcome strong[data-tone=review]{color:var(--rust)}
+.outcome strong[data-tone=done]{color:var(--green)}
+.labels{display:grid;grid-template-columns:87px minmax(0,1fr) minmax(100px,.52fr);gap:12px;padding:9px 10px 9px 5px;color:var(--muted);font:600 12px var(--mono);letter-spacing:.035em}
+.labels span:last-child{text-align:right}
+#noRows{padding-block:20px}
+#printView{display:none}
+#privacy{margin-top:30px;border-top:1px solid var(--line);padding-top:12px}
+@media(max-width:910px){.work{grid-template-columns:minmax(275px,.76fr) minmax(0,1fr);gap:19px}.shell{padding-inline:18px}.labels,.book{grid-template-columns:78px 1fr 102px;gap:6px}.book small{font-size:13px}.listHead{align-items:stretch;flex-direction:column}.listHead div{width:100%}}
+@media(max-width:760px),(max-height:690px){#reader{position:static}}
+@media(max-width:760px){.work{grid-template-columns:1fr}.route{grid-template-columns:1fr;gap:18px;padding:20px 0}.reg{width:100%;text-align:left}.top{gap:8px}.top .minor{display:none}.top .eyebrow{border:0;padding:0}.top button{margin-left:auto}.listHead{flex-direction:row;align-items:center}.listHead div{width:min(100%,240px)}.scanBox{padding:18px}.work{margin-top:18px}.ledger button{min-height:46px}#reader{scroll-margin-top:8px}}
+@media(max-width:480px){.shell{padding-inline:13px}.top .eyebrow{display:none}.listHead{align-items:stretch;flex-direction:column}.listHead div{width:100%}.book{grid-template-columns:minmax(0,1fr) minmax(84px, .55fr);gap:6px 10px;padding:12px 9px}.book .serial{grid-column:1/-1;display:flex;gap:10px;align-items:baseline}.serial small{margin-top:0}.labels{display:none}.stops span+span:before{width:16px}.filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.filters button{padding:8px;overflow-wrap:anywhere}.enter button{padding-inline:14px}.mark b{font-size:25px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{
+ @page{size:A4 portrait;margin:13mm 12mm}
+ body{background:white;color:black;font:10pt/1.25 Arial,sans-serif}
+ header,main,#jump{display:none!important}
+ #printView{display:block}
+ #printView h1{font:700 20pt Georgia,serif}
+ #printView h2{font-size:11pt;margin:7pt 0}
+ #printView p{margin:6pt 0}
+ table{width:100%;border-collapse:collapse;font-size:9pt}
+ th,td{padding:4.5pt 3pt;vertical-align:top;border-bottom:.5pt solid #999;text-align:left;overflow-wrap:anywhere}
+ th{border-block:1pt solid}
+ tr{break-inside:avoid}
+ th:first-child{width:65pt}
+ .print-note{font-size:10pt;break-inside:avoid}
+}
+@media(pointer:coarse){button,input,summary,.top button,.filters button,.ledger button{min-height:48px}}
+@supports (padding:max(0px)){.shell{padding-left:max(var(--gap,clamp(16px,4vw,60px)),env(safe-area-inset-left));padding-right:max(var(--gap,clamp(16px,4vw,60px)),env(safe-area-inset-right))}}
+@media(max-width:910px){.shell{--gap:18px}}@media(max-width:480px){.shell{--gap:13px}}
+@media(prefers-contrast:more){:root{--line:#526763;--muted:#293b37}}
+</style>
+</head>
+<body>
+<a id="jump" href="#list">Skip to the cart</a>
+<header>
+ <div class="shell top">
+  <div class="mark" translate="no"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M2 26h28M5 22V6h5v16zm9 0V3h4v19zm11 0L21 8l4-1.3 4 14z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><b>Last Cart</b></div>
+  <span class="eyebrow">Library dispatch</span>
+  <span class="minor">Practice run · Fictional holds</span>
+  <button id="print" type="button"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 7V2h10v5M5 15H2V7h16v8h-3M5 12h10v6H5z"/></svg>Print list</button>
+ </div>
+</header>
+<main class="shell">
+ <section class="route" aria-label="Dispatch summary">
+  <div><p class="eyebrow" id="origin"></p><h1 id="title"></h1><div class="stops" id="stops"></div></div>
+  <div class="reg"><strong id="counter" aria-live="polite"></strong><progress id="progress" aria-label="Copies checked"></progress><p class="minor" id="cut"></p></div>
+ </section>
+ <div class="work">
+  <section id="reader" aria-label="Barcode desk">
+   <div class="scanBox">
+    <h2><label for="scan">Scan a copy</label></h2>
+    <form id="form">
+     <div class="enter"><input id="scan" name="barcode" placeholder="000000…" inputmode="numeric" autocomplete="off" spellcheck="false" aria-describedby="tip feedback"><button class="primary" type="submit">Check</button></div>
+     <p class="minor" id="tip">Enter all six digits, including any leading zero.</p>
+     <div id="feedback" role="status" aria-live="polite" aria-atomic="true"></div>
+    </form>
+    <div id="focus" aria-label="Copy details" role="region"></div>
+   </div>
+   <div class="ledger"><button type="button" id="undo" disabled>Undo last check</button><button type="button" id="save" disabled>Save log</button></div>
+   <details><summary>How to sort a copy</summary>
+    <p>Match the barcode and format. Read any pickup note before you move the book. If the suggestion looks wrong, set the book aside for the desk.</p>
+    <p>Messages received after the cutoff need a fresh list. Checks stay in this tab until you reload or close it. Save the log first.</p>
+   </details>
+  </section>
+  <section id="list" tabindex="-1" aria-labelledby="list-title">
+   <div class="listHead"><h2 id="list-title">On the cart</h2><div><label class="query" for="find">Find by title, barcode or hold</label><input type="search" id="find" name="find" placeholder="Title, barcode or hold…" autocomplete="off"></div></div>
+   <div id="filters" class="filters" role="group" aria-label="Filter the cart"></div>
+   <div class="labels" aria-hidden="true"><span>Barcode</span><span>Copy</span><span>Suggestion</span></div>
+   <div id="shelf"></div>
+   <p hidden id="noRows">No copies match. Try another title or filter.</p>
+   <p class="minor" id="privacy">This practice list works offline. Spark reads the notes it can finish. You decide where each copy goes.</p>
+  </section>
+ </div>
+</main>
+<section id="printView" aria-label="Paper checklist"></section>
+<script type="application/json" id="run">{"route":"R4","from":"Central","loaded":"12:00","asOf":"15:40","departure":"16:00","stops":["Lake","Oak","Hill"],"rows":[{"hold":"H31","barcode":"025174","title":"Pines in Winter","edition":"Hardback","bin":"Lake","kind":"DESK","to":null,"reason":"The note leaves the pickup unresolved.","notes":[{"key":"N01","hold":"H31","at":"12:04","text":"Could you send this to Oak instead? I work next door now.","action":"ASK"}]},{"hold":"H32","barcode":"025147","title":"Pines in Winter","edition":"Large print","bin":"Lake","kind":"PULL","to":null,"reason":"Check the cancellation before removing this copy.","notes":[{"key":"N21","hold":"H32","at":"15:39","text":"I was going to ask for Oak. Forget it, I bought my own. Please cancel the large print book.","edition":"Large print","action":"CANCEL"}]},{"hold":"H33","barcode":"318280","title":"Clay and Current","edition":"2nd ed.","bin":"Hill","kind":"DESK","to":null,"reason":"The note leaves the pickup unresolved.","notes":[{"key":"N04","hold":"H33","at":"12:45","text":"The book is for my class. Could I collect it at the post office?","action":"ASK"}]},{"hold":"H34","barcode":"450209","title":"Orchids of the Jetty","edition":"Hardback","bin":"Oak","kind":"DESK","to":null,"reason":"The note does not name the suggested branch.","notes":[{"key":"N07","hold":"H34","at":"13:09","text":"My stop on the bus is Hill these days. Please switch my pickup there.","action":"LAKE"}]},{"hold":"H35","barcode":"610872","title":"Paper Streets","edition":"Paperback","bin":"Hill","kind":"DESK","to":null,"reason":"More than one message. Ask the desk to reconcile them.","notes":[{"key":"N11","hold":"H35","at":"14:00","text":"Send this to Lake, please.","action":"ASK"},{"key":"N20","hold":"H35","at":"15:33","text":"I changed my mind. Take this off the list.","action":"CANCEL"}]},{"hold":"H36","barcode":"328174","title":"The Spare Chair","edition":"Audio CD","bin":"Oak","kind":"DESK","to":null,"reason":"The requested format differs from the copy on this cart.","notes":[{"key":"N15","hold":"H36","at":"14:59","text":"Bring the hardback to Lake instead.","edition":"Hardback","action":"LAKE"}]},{"hold":"H37","barcode":"803275","title":"Only on a Tuesday","edition":"Hardback","bin":"Lake","kind":"KEEP","to":"Lake","reason":"Check that the original pickup still stands.","notes":[{"key":"N12","hold":"H37","at":"14:09","text":"Please leave it where it is. Don't cancel it!","action":"KEEP"}]},{"hold":"H38","barcode":"975903","title":"A Pass for the Ferry","edition":"Paperback","bin":"Hill","kind":"DESK","to":null,"reason":"The run stopped here. Read the note at the desk.","notes":[{"key":"N16","hold":"H38","at":"15:03","text":"I want it at Oak. It's on my route home.","action":"UNREAD"}]},{"hold":"H39","barcode":"063110","title":"A Pass for the Ferry","edition":"Audio CD","bin":"Hill","kind":"DESK","to":null,"reason":"The note leaves the pickup unresolved.","notes":[{"key":"N06","hold":"H39","at":"13:04","text":"Could you move it to Oak or Lake? I won't know which until tomorrow.","action":"ASK"}]},{"hold":"H40","barcode":"388170","title":"Paper Streets","edition":"Large print","bin":"Oak","kind":"DESK","to":null,"reason":"The note leaves the pickup unresolved.","notes":[{"key":"N03","hold":"H40","at":"12:36","text":"I asked about Lake, but please leave this exactly as booked.","action":"ASK"}]},{"hold":"H41","barcode":"441002","title":"Out of Season","edition":"Bilingual","bin":"Lake","kind":"DESK","to":null,"reason":"The note leaves the pickup unresolved.","notes":[{"key":"N17","hold":"H41","at":"15:13","text":"Is the library open on Sundays?","action":"ASK"}]},{"hold":"H42","barcode":"665107","title":"The Kite Atlas","edition":"Map pack","bin":"Hill","kind":"KEEP","to":"Hill","reason":"Check that the original pickup still stands.","notes":[{"key":"N19","hold":"H42","at":"15:32","text":"Keep the original reservation as it is, please.","action":"KEEP"}]},{"hold":"H43","barcode":"590206","title":"Night at the Weir","edition":"Paperback","bin":"Oak","kind":"KEEP","to":"Oak","reason":"Check that the original pickup still stands.","notes":[{"key":"N08","hold":"H43","at":"13:16","text":"No change to the pickup branch. I'll just be a day late.","action":"KEEP"}]},{"hold":"H44","barcode":"128810","title":"Four Quiet Stops","edition":"Hardback","bin":"Oak","kind":"DESK","to":null,"reason":"The note leaves the pickup unresolved.","notes":[{"key":"N13","hold":"H44","at":"14:32","text":"I can only get to the Hill desk. Can they have my book?","action":"ASK"}]},{"hold":"H45","barcode":"541202","title":"Drawn From Memory","edition":"Workbook","bin":"Lake","kind":"DESK","to":null,"reason":"Two branches appear in the note. Check which one applies.","notes":[{"key":"N18","hold":"H45","at":"15:17","text":"Don't send the workbook to Hill. I'd like to collect it at Oak.","action":"LAKE"}]},{"hold":"H46","barcode":"020513","title":"At the Kiln","edition":"1st ed.","bin":"Hill","kind":"DESK","to":null,"reason":"The note leaves the pickup unresolved.","notes":[{"key":"N02","hold":"H46","at":"12:11","text":"My neighbour found me a copy. You can free this one up.","action":"ASK"}]},{"hold":"H47","barcode":"975931","title":"A Pass for the Ferry","edition":"Paperback","bin":"Oak","kind":"ROUTE","to":"Oak","reason":"No changes since the pull list.","notes":[]},{"hold":"H48","barcode":"441003","title":"Out of Season","edition":"Large print","bin":"Hill","kind":"ROUTE","to":"Hill","reason":"No changes since the pull list.","notes":[]},{"hold":"H49","barcode":"760215","title":"Canopy Index","edition":"Hardback","bin":"Oak","kind":"MOVE","to":"Lake","reason":"Check the new pickup branch against the note.","notes":[{"key":"N09","hold":"H49","at":"13:40","text":"Change the pickup to Lake, please.","action":"LAKE"}]},{"hold":"H50","barcode":"312098","title":"Mint Tea Almanac","edition":"Paperback","bin":"Lake","kind":"ROUTE","to":"Lake","reason":"No changes since the pull list.","notes":[]},{"hold":"H51","barcode":"800719","title":"When the Lock Turns","edition":"Hardback","bin":"Oak","kind":"PULL","to":null,"reason":"Check the cancellation before removing this copy.","notes":[{"key":"N10","hold":"H51","at":"13:48","text":"Please cancel. I thought this was the audio version.","action":"CANCEL"}]},{"hold":"H52","barcode":"038790","title":"South Pier","edition":"Paperback","bin":"Lake","kind":"PULL","to":null,"reason":"Check the cancellation before removing this copy.","notes":[{"key":"N05","hold":"H52","at":"12:46","text":"Won't need this one after all. Thanks.","action":"CANCEL"}]},{"hold":"H53","barcode":"610824","title":"Paper Streets","edition":"Paperback","bin":"Oak","kind":"PULL","to":null,"reason":"Check the cancellation before removing this copy.","notes":[{"key":"N14","hold":"H53","at":"14:44","text":"Please drop the request for this title.","action":"CANCEL"}]},{"hold":"H54","barcode":"408193","title":"Walking to the Market","edition":"Paperback","bin":"Hill","kind":"ROUTE","to":"Hill","reason":"No changes since the pull list.","notes":[]}]}</script>
+<script>
+'use strict'
+const $ = id => document.getElementById(id)
+const run = JSON.parse($('run').textContent)
+const books = new Map(run.rows.map(x=>[x.barcode,x]))
+const checked = new Map()
+let changed=false
+const tags = {PULL:'Pull', DESK:'Desk review', MOVE:'Move to ', KEEP:'Keep at ', ROUTE:'Send to '}
+const labels = {KEEP:'Keep original pickup', CANCEL:'Cancel hold', ASK:'Ask the desk',
+  LAKE:'Lake', OAK:'Oak', HILL:'Hill'}
+const states = {
+  'All':()=>true, 'With notes':x=>x.notes.length>0, 'Desk only':x=>x.kind==='DESK',
+  'Unchecked':x=>!checked.has(x.barcode)
+}
+let active = null, verified = false, filter = 'All'
+const scan = $('scan')
+const item = (tag, text, css='') => {
+  const node = document.createElement(tag)
+  node.textContent = text
+  if (css) node.className = css
+  return node
+}
+const action = (label, onClick, css='') => {
+  const b = item('button',label,css)
+  b.type = 'button'
+  b.addEventListener('click',onClick)
+  return b
+}
+const summary = x => x.kind==='PULL' ? 'Pull copy' : tags[x.kind] + (x.to||'')
+const result = x => checked.get(x.barcode)
+const sorted = [...run.rows].sort((a,b)=>{
+  const latest = x=>x.notes.length ? x.notes[x.notes.length-1].at : ''
+  return latest(b).localeCompare(latest(a)) || a.barcode.localeCompare(b.barcode)
+})
+$('origin').textContent = 'Route ' + run.route + ' / ' + run.from + ' library'
+$('title').textContent = 'The ' + run.departure + ' van'
+$('stops').append(...run.stops.map(s=>item('span',s)))
+$('cut').textContent = 'Pull list ' + run.loaded + ' · Changes through ' + run.asOf
+$('progress').max = run.rows.length
+function tell(text, alert=false) {
+  $('feedback').textContent=text
+  $('feedback').classList.toggle('alert',alert)
+  if(alert) scan.setAttribute('aria-invalid','true')
+  else scan.removeAttribute('aria-invalid')
+}
+function focusScan() {
+  scan.focus()
+  scan.select()
+}
+function refresh() {
+  const q=$('find').value.trim().toLowerCase()
+  const matches=x=>[x.title,x.barcode,x.hold,x.edition].some(s=>s.toLowerCase().includes(q))
+  const showing=sorted.filter(x=>matches(x)&&states[filter](x))
+  $('counter').textContent=checked.size+' of '+books.size+' checked'
+  $('progress').value=checked.size
+  $('save').disabled=$('undo').disabled=!checked.size
+  $('save').textContent=checked.size===books.size ? 'Save final log' : 'Save log'
+  for (const b of $('filters').children) {
+    b.setAttribute('aria-pressed',String(filter===b.dataset.tag))
+    b.textContent=b.dataset.tag+' '+sorted.filter(x=>matches(x)&&states[b.dataset.tag](x)).length
+  }
+  $('noRows').hidden=showing.length>0
+  $('noRows').textContent=filter==='Unchecked'&&!q&&checked.size===books.size ?
+    'Every copy has a decision. Save the final log.' : 'No copies match. Try another title or filter.'
+  $('shelf').replaceChildren(...showing.map(x=>{
+    const b=action('',()=>view(x,false),'book')
+    b.dataset.code=x.barcode
+    b.setAttribute('translate','no')
+    if(active===x) b.setAttribute('aria-current','true')
+    const id=item('span','','serial')
+    id.append(item('code',x.barcode),item('small',x.hold))
+    const copy=item('span',x.title,'title')
+    copy.append(item('small',x.edition+' · '+x.bin))
+    const done=result(x)
+    const state=item('span','','outcome')
+    const phrase=item('strong',done ? done : summary(x))
+    phrase.dataset.tone=done?'done':(!x.to?'review':'pending')
+    const when=x.notes.length ? x.notes.at(-1).at : 'No note'
+    state.append(phrase,item('small',done?'Checked':when))
+    b.append(id,copy,state)
+    return b
+  }))
+}
+function start() {
+  const intro=item('div','','welcome')
+  const h=item('div','','shelf')
+  h.append(item('b',checked.size===books.size?'Cart checked':sorted.some(x=>!result(x)&&x.notes.length)?'Latest unchecked note':'Next copy'))
+  intro.append(h)
+  if(checked.size===books.size) {
+    const counts=[...run.stops,'Pulled','Set aside'].map(stop=>stop+': '+[...checked.values()].filter(x=>x===stop).length)
+    intro.append(item('p',counts.join(' · ')),item('p','Save the final log before closing this tab.','minor'))
+  } else {
+    const next=sorted.find(x=>!result(x))
+    intro.append(item('p',next.title+' · '+next.edition))
+    intro.append(item('p',next.notes.length ? 'Pickup note at '+next.notes.at(-1).at+'. Check it against the original slip.' : 'Match this copy to its original pickup branch.','minor'))
+    intro.append(action('Try '+next.barcode,()=>view(next,true),'demo'))
+  }
+  $('focus').replaceChildren(intro)
+}
+function view(book, scanned) {
+  active=book
+  verified=scanned && !result(book)
+  scan.value=''
+  refresh()
+  const id=item('div','','identity')
+  id.append(item('code',book.barcode),item('small',book.hold,'mono'))
+  const details=[id,item('h3',book.title),item('p',book.edition+' · Original stop: '+book.bin,'caption')]
+  for (const n of book.notes) {
+    const note=item('div','','note')
+    note.append(item('small',n.at+' · '+n.key+(n.edition?' · '+n.edition:'')),
+      item('blockquote',n.text),item('p',n.action==='UNREAD'?'No model result.':'Spark: '+labels[n.action],'pred'))
+    details.push(note)
+  }
+  const advice=item('div','','advice')
+  const row=book.kind==='DESK'?'Desk review':summary(book)
+  advice.append(item('b',row),item('p',book.reason))
+  details.push(advice)
+  const buttons=item('div','','challenge')
+  if (result(book)) {
+    tell(book.barcode+' already checked: '+result(book)+'.')
+    buttons.append(action('Reopen this check',()=>reopen(book)))
+  } else if (!verified) {
+    tell('Preview only. Match the barcode before sorting.')
+    buttons.append(action('Try '+book.barcode,()=>view(book,true),'demo'))
+  } else {
+    tell('Matched '+book.barcode+' · '+book.edition+'.')
+    if (book.kind!=='DESK') {
+      const decision=book.kind==='PULL'?'Pulled':book.to
+      const label=decision==='Pulled'?'Confirm pull':'Confirm '+decision
+      buttons.append(action(label,()=>record(book,decision),'primary'))
+    }
+    buttons.append(action('Set aside for the desk',()=>record(book,'Set aside'),book.kind==='DESK'?'primary':''))
+  }
+  if (!result(book)) buttons.append(action('Back to scanner',()=>clear('Copy left unchecked.')))
+  details.push(buttons)
+  $('focus').replaceChildren(...details)
+  // A scanner sends Enter. Never let a second scan press a decision button.
+  focusScan()
+  $('reader').scrollIntoView({block:'nearest'})
+}
+function clear(message) {
+  active=null
+  verified=false
+  scan.value=''
+  tell(message)
+  refresh()
+  start()
+  focusScan()
+}
+function record(book,value) {
+  if (active!==book || !verified || result(book)) return
+  checked.set(book.barcode,value)
+  changed=true
+  clear(book.barcode+' · '+book.title+': '+value+'.')
+}
+function reopen(book) {
+  checked.delete(book.barcode)
+  changed=checked.size>0
+  clear('Reopened '+book.barcode+'. Scan it again.')
+}
+scan.addEventListener('input',()=>{
+  if(active) {
+    active=null
+    verified=false
+    refresh()
+    start()
+  }
+  tell('')
+})
+function fail(message) {
+  active=null
+  verified=false
+  refresh()
+  start()
+  tell(message,true)
+  focusScan()
+}
+$('form').addEventListener('submit',event=>{
+  event.preventDefault()
+  const v=scan.value.trim()
+  if(!/^[0-9]{6}$/.test(v)) return fail('Use all six digits from the book label.')
+  const x=books.get(v)
+  if(!x) return fail('No copy '+v+' on this list. Set it aside for the desk.')
+  view(x,true)
+})
+$('undo').addEventListener('click',()=>{
+  const key=[...checked.keys()].at(-1)
+  if (key) reopen(books.get(key))
+})
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape' && document.activeElement!==$('find')) {
+    e.preventDefault()
+    clear('Ready for the next barcode.')
+  }
+})
+for(const tag of Object.keys(states)) {
+  const b=action(tag,()=>{filter=tag;refresh()})
+  b.dataset.tag=tag
+  $('filters').append(b)
+}
+$('find').addEventListener('input', refresh)
+$('save').addEventListener('click',()=>{
+  const head='hold,copy,original,checked_decision,cutoff\n'
+  const text=run.rows.map(x=>[x.hold,'B-'+x.barcode,x.bin,result(x)||'Unchecked',run.asOf].join(',')).join('\n')
+  const anchor=document.createElement('a')
+  const url=URL.createObjectURL(new Blob([head,text,'\n'],{type:'text/csv;charset=utf-8'}))
+  anchor.href=url
+  anchor.download=run.route+'-'+(checked.size===books.size?'complete':'partial')+'.csv'
+  anchor.click()
+  changed=false
+  setTimeout(()=>URL.revokeObjectURL(url),30000)
+  tell('Log requested. '+(books.size-checked.size)+' copies still unchecked.')
+})
+function printSheet() {
+  const page=$('printView')
+  const short='Last Cart / '+run.from+' · '+run.route+' · '+run.departure
+  page.replaceChildren(item('h1',short),item('p','Practice list. Notes through '+run.asOf+'. '+
+    checked.size+' of '+books.size+' checked. Read each note before acting.'))
+  const table=item('table','')
+  const head=table.createTHead().insertRow()
+  for(const label of ['Copy','Title / format','From','Suggestion','Note','Decision'])head.append(item('th',label))
+  const body=table.createTBody()
+  for(const x of sorted) {
+    const row=body.insertRow()
+    for(const value of [x.barcode,x.title+' / '+x.edition,x.bin,summary(x),x.notes.map(n=>n.key).join(', '),result(x)||'________']) {
+      row.insertCell().textContent=value
+    }
+  }
+  page.append(table)
+  const page2=item('section','')
+  page2.style.breakBefore='page'
+  page2.append(item('h1','Pickup notes / '+run.route),item('p','Compare each request with the copy and the printed branch. Set unclear requests aside.'))
+  for(const x of sorted) for (const n of x.notes) {
+    const p=item('p','','print-note')
+    p.append(item('b',n.key+' · '+n.at+' · '+x.barcode+(n.edition?' · '+n.edition:'')+'  '),document.createTextNode(n.text))
+    page2.append(p)
+  }
+  if(run.rows.some(x=>x.notes.length))page.append(page2)
+}
+window.addEventListener('beforeunload',event=>{
+  if (changed) {event.preventDefault();event.returnValue=true}
+})
+window.addEventListener('beforeprint',printSheet)
+$('print').addEventListener('click',()=>window.print())
+refresh()
+start()
+
+</script>
+</body>
+</html>

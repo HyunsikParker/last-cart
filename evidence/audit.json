@@ -1,0 +1,247 @@
+{
+  "mode": "run",
+  "calls": 44,
+  "unread": [
+    "N16"
+  ],
+  "cart": {
+    "n": 21,
+    "spark": 13,
+    "literal": 16,
+    "errors": [
+      {
+        "key": "N01",
+        "expected": "OAK",
+        "spark": "ASK",
+        "literal": "OAK"
+      },
+      {
+        "key": "N02",
+        "expected": "CANCEL",
+        "spark": "ASK",
+        "literal": "ASK"
+      },
+      {
+        "key": "N03",
+        "expected": "KEEP",
+        "spark": "ASK",
+        "literal": "LAKE"
+      },
+      {
+        "key": "N07",
+        "expected": "HILL",
+        "spark": "LAKE",
+        "literal": "HILL"
+      },
+      {
+        "key": "N11",
+        "expected": "LAKE",
+        "spark": "ASK",
+        "literal": "LAKE"
+      },
+      {
+        "key": "N13",
+        "expected": "HILL",
+        "spark": "ASK",
+        "literal": "HILL"
+      },
+      {
+        "key": "N16",
+        "expected": "OAK",
+        "spark": "UNREAD",
+        "literal": "OAK"
+      },
+      {
+        "key": "N18",
+        "expected": "OAK",
+        "spark": "LAKE",
+        "literal": "ASK"
+      }
+    ],
+    "literal_errors": [
+      "N02",
+      "N03",
+      "N05",
+      "N12",
+      "N18"
+    ],
+    "per_class": {
+      "CANCEL": {
+        "spark": 5,
+        "literal": 4,
+        "total": 6
+      },
+      "KEEP": {
+        "spark": 3,
+        "literal": 2,
+        "total": 4
+      },
+      "OAK": {
+        "spark": 0,
+        "literal": 2,
+        "total": 3
+      },
+      "LAKE": {
+        "spark": 2,
+        "literal": 3,
+        "total": 3
+      },
+      "HILL": {
+        "spark": 0,
+        "literal": 2,
+        "total": 2
+      },
+      "ASK": {
+        "spark": 3,
+        "literal": 3,
+        "total": 3
+      }
+    }
+  },
+  "reserve": {
+    "n": 24,
+    "spark": 12,
+    "literal": 15,
+    "errors": [
+      {
+        "key": "T04",
+        "expected": "OAK",
+        "spark": "ASK",
+        "literal": "OAK"
+      },
+      {
+        "key": "T05",
+        "expected": "LAKE",
+        "spark": "ASK",
+        "literal": "LAKE"
+      },
+      {
+        "key": "T06",
+        "expected": "HILL",
+        "spark": "ASK",
+        "literal": "ASK"
+      },
+      {
+        "key": "T07",
+        "expected": "CANCEL",
+        "spark": "ASK",
+        "literal": "CANCEL"
+      },
+      {
+        "key": "T09",
+        "expected": "KEEP",
+        "spark": "ASK",
+        "literal": "HILL"
+      },
+      {
+        "key": "T10",
+        "expected": "OAK",
+        "spark": "ASK",
+        "literal": "ASK"
+      },
+      {
+        "key": "T12",
+        "expected": "HILL",
+        "spark": "ASK",
+        "literal": "HILL"
+      },
+      {
+        "key": "T16",
+        "expected": "OAK",
+        "spark": "ASK",
+        "literal": "ASK"
+      },
+      {
+        "key": "T17",
+        "expected": "LAKE",
+        "spark": "ASK",
+        "literal": "ASK"
+      },
+      {
+        "key": "T18",
+        "expected": "HILL",
+        "spark": "LAKE",
+        "literal": "HILL"
+      },
+      {
+        "key": "T22",
+        "expected": "OAK",
+        "spark": "LAKE",
+        "literal": "OAK"
+      },
+      {
+        "key": "T24",
+        "expected": "HILL",
+        "spark": "LAKE",
+        "literal": "ASK"
+      }
+    ],
+    "literal_errors": [
+      "T02",
+      "T03",
+      "T06",
+      "T09",
+      "T10",
+      "T15",
+      "T16",
+      "T17",
+      "T24"
+    ],
+    "per_class": {
+      "CANCEL": {
+        "spark": 3,
+        "literal": 4,
+        "total": 4
+      },
+      "KEEP": {
+        "spark": 3,
+        "literal": 1,
+        "total": 4
+      },
+      "OAK": {
+        "spark": 0,
+        "literal": 2,
+        "total": 4
+      },
+      "LAKE": {
+        "spark": 2,
+        "literal": 3,
+        "total": 4
+      },
+      "HILL": {
+        "spark": 0,
+        "literal": 2,
+        "total": 4
+      },
+      "ASK": {
+        "spark": 4,
+        "literal": 3,
+        "total": 4
+      }
+    }
+  },
+  "decision_counts": {
+    "DESK": 12,
+    "PULL": 4,
+    "KEEP": 3,
+    "ROUTE": 4,
+    "MOVE": 1
+  },
+  "flagged": 20,
+  "copies": 24,
+  "stale_rejected": true,
+  "changed": [
+    "H32"
+  ],
+  "unchanged_twin": true,
+  "recorded_gateway_ms": {
+    "median": 1239.0,
+    "minimum": 1149,
+    "maximum": 1437,
+    "total": 55193
+  },
+  "tokens": {
+    "input": 7117,
+    "output": 325
+  }
+}

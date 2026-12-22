@@ -1,0 +1,382 @@
+{
+  "mode": "run",
+  "harness": "9f77f678277b483671c6e49aefe53f853eefc379",
+  "instructionSha256": "5a109a39bd3257bfad4fa4e8316a05e351ba3e6a076994ac8af433684be4d25f",
+  "sampling": {
+    "temperature": 0,
+    "topK": 1,
+    "topP": 1,
+    "presencePenalty": 0
+  },
+  "decoding": {
+    "seed": 493,
+    "max_tokens": 32,
+    "stream": false,
+    "cache_prompt": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "records": [
+    {
+      "key": "N01",
+      "sha256": "4bbb00766b0a5c95578005b467e6ad73a0ff2d882a1e2911a3ba93427df7c094",
+      "action": "ASK",
+      "ms": 1262,
+      "input": 164,
+      "output": 6
+    },
+    {
+      "key": "N02",
+      "sha256": "6ce1aa80ac1bbe21e931234e681ac878173eed9957e88b3c22d90608a49ebc3a",
+      "action": "ASK",
+      "ms": 1213,
+      "input": 164,
+      "output": 6
+    },
+    {
+      "key": "N03",
+      "sha256": "e52b95bf1fbc01a5830639973d42426e840681d2608bcf3b746901f1df85205b",
+      "action": "ASK",
+      "ms": 1313,
+      "input": 163,
+      "output": 11
+    },
+    {
+      "key": "N04",
+      "sha256": "e4066da133f0dfe0fa213b98d9c99c36f633d53d91626e3a84d883882afcfc6d",
+      "action": "ASK",
+      "ms": 1242,
+      "input": 166,
+      "output": 6
+    },
+    {
+      "key": "N05",
+      "sha256": "cd3c050282b22916e556d2a6be701a2cfbbfb81c7042c392f08bb798094996b0",
+      "action": "CANCEL",
+      "ms": 1269,
+      "input": 161,
+      "output": 8
+    },
+    {
+      "key": "N06",
+      "sha256": "1b8dfbc48d5a28131882776ab239a9dad1afa32ec42fc4ee36a3fce54bfb618f",
+      "action": "ASK",
+      "ms": 1296,
+      "input": 167,
+      "output": 6
+    },
+    {
+      "key": "N07",
+      "sha256": "e44f8b1f407cdd467339edbbc21126896770b359b6dae2781839b8402ab31253",
+      "action": "LAKE",
+      "ms": 1349,
+      "input": 166,
+      "output": 12
+    },
+    {
+      "key": "N08",
+      "sha256": "aeec2c9a71481b01ffcb0b1f17d6f3cb837d70e2d23487838a548eb7c9d9b3c4",
+      "action": "KEEP",
+      "ms": 1243,
+      "input": 165,
+      "output": 7
+    },
+    {
+      "key": "N09",
+      "sha256": "4fbddb64367d156a426de17bd8eb2232f995e53112207d83ddf0f97ee0c42dc3",
+      "action": "LAKE",
+      "ms": 1197,
+      "input": 158,
+      "output": 7
+    },
+    {
+      "key": "N10",
+      "sha256": "6d940e26463cf9dce069af9f8105630379accdf56f3e38f801d7e21355326bf2",
+      "action": "CANCEL",
+      "ms": 1263,
+      "input": 161,
+      "output": 8
+    },
+    {
+      "key": "N11",
+      "sha256": "2dfb229a2fa2367843b4ebfda755d018eb3bb7661dbe38d5fdd7a1db57543bc4",
+      "action": "ASK",
+      "ms": 1167,
+      "input": 157,
+      "output": 6
+    },
+    {
+      "key": "N12",
+      "sha256": "614c32fa61ed3fd5744826a949631db2433a7546bd0b6c56bd58287cc942f70d",
+      "action": "KEEP",
+      "ms": 1228,
+      "input": 162,
+      "output": 7
+    },
+    {
+      "key": "N13",
+      "sha256": "c5c05d78dcb2acd381bf98ee851714d166c8e4e56499a312dd1b7f57f9eedef5",
+      "action": "ASK",
+      "ms": 1228,
+      "input": 165,
+      "output": 6
+    },
+    {
+      "key": "N14",
+      "sha256": "f870e7c51f265b89cb06d4790092eef535164479738eaec57f87679225c97037",
+      "action": "CANCEL",
+      "ms": 1372,
+      "input": 158,
+      "output": 8
+    },
+    {
+      "key": "N15",
+      "sha256": "dd9a8abd0a40d4800d77927421dff1073ba76cba12675218a8ef015282692ede",
+      "action": "LAKE",
+      "ms": 1254,
+      "input": 158,
+      "output": 7
+    },
+    {
+      "key": "N16",
+      "sha256": "f4b115a47348753b0423c3610add51fa377db6fc11e65f7d22faf4b0a6a15c73",
+      "action": "UNREAD",
+      "ms": 0,
+      "input": 0,
+      "output": 0
+    },
+    {
+      "key": "N17",
+      "sha256": "37a885f1a7daedfbba803cd802611b0acbfd25f9d6316fadb41f5de2be3d3014",
+      "action": "ASK",
+      "ms": 1200,
+      "input": 157,
+      "output": 6
+    },
+    {
+      "key": "N18",
+      "sha256": "fce9c278b6bf7b4d592a700d6b4867ce0864e90c3b1cff704345c6488b6c20a1",
+      "action": "LAKE",
+      "ms": 1294,
+      "input": 168,
+      "output": 7
+    },
+    {
+      "key": "N19",
+      "sha256": "6521bb394a9748bfd1ca97f71b019ac05eaccf96c9595ebbe7c4aa33b8163973",
+      "action": "KEEP",
+      "ms": 1203,
+      "input": 160,
+      "output": 7
+    },
+    {
+      "key": "N20",
+      "sha256": "a087972ac5c59d1b17530e3ed3ea7f546d1beaad34255350a4cfb30e4442edca",
+      "action": "CANCEL",
+      "ms": 1308,
+      "input": 161,
+      "output": 8
+    },
+    {
+      "key": "N21",
+      "sha256": "862fc8bd37a8ef05b2f96c23fa75cff2ff094496d9fae445a40bfad0f563fd8d",
+      "action": "CANCEL",
+      "ms": 1339,
+      "input": 174,
+      "output": 8
+    },
+    {
+      "key": "T01",
+      "sha256": "e1ae2b9cdcf0d36139983d451e0981bb0546c6d535826556fb59aa084fa92e53",
+      "action": "CANCEL",
+      "ms": 1213,
+      "input": 158,
+      "output": 8
+    },
+    {
+      "key": "T02",
+      "sha256": "3e741c79c3ebba98b7b61b9ab880c8325d2967794593c4bc61dc545a39fecb56",
+      "action": "ASK",
+      "ms": 1149,
+      "input": 156,
+      "output": 6
+    },
+    {
+      "key": "T03",
+      "sha256": "ed4ab81d90617cac1f463f991ffe8c30b6310e2f0238c5be86b0c4aa070bfa93",
+      "action": "KEEP",
+      "ms": 1317,
+      "input": 159,
+      "output": 12
+    },
+    {
+      "key": "T04",
+      "sha256": "1d8b0ea0713da531d3408b208fd922869ba49ff5001b306dedf2a5f9038ed909",
+      "action": "ASK",
+      "ms": 1193,
+      "input": 158,
+      "output": 6
+    },
+    {
+      "key": "T05",
+      "sha256": "5338ffe2a956906d3199512e739beba65cd0b8c31e9721d6b00facf4a2a53cae",
+      "action": "ASK",
+      "ms": 1220,
+      "input": 163,
+      "output": 6
+    },
+    {
+      "key": "T06",
+      "sha256": "eb6040a8bedabbb1154b9a7c5f3434226f0c2cc8db8af27e9c8de36e14617a6c",
+      "action": "ASK",
+      "ms": 1191,
+      "input": 159,
+      "output": 6
+    },
+    {
+      "key": "T07",
+      "sha256": "99d5df820fbea93fc29f1ec41e610224ae840be39669658df0ca4a41a134dbec",
+      "action": "ASK",
+      "ms": 1170,
+      "input": 160,
+      "output": 6
+    },
+    {
+      "key": "T08",
+      "sha256": "013b7fae11178506313df5b71651c8512cee44f4d89d2d31c68c3a3cf709b1c1",
+      "action": "ASK",
+      "ms": 1191,
+      "input": 158,
+      "output": 6
+    },
+    {
+      "key": "T09",
+      "sha256": "1d4471d8a061101e6b1553235bf3df1234fa1def9f0c1ea039f413168ca04e02",
+      "action": "ASK",
+      "ms": 1315,
+      "input": 163,
+      "output": 11
+    },
+    {
+      "key": "T10",
+      "sha256": "dc8013f4ef4f740649e9cd89e1ef0df7235e1dd50092f95ef1c76f2971fcc71b",
+      "action": "ASK",
+      "ms": 1405,
+      "input": 159,
+      "output": 6
+    },
+    {
+      "key": "T11",
+      "sha256": "86b1122e64359e14f18bb193eac491f09d3f053482c489aa005ed9e613c8d4b1",
+      "action": "LAKE",
+      "ms": 1211,
+      "input": 159,
+      "output": 7
+    },
+    {
+      "key": "T12",
+      "sha256": "f71d31a84e8f925bae52cf6d3ead6a04f7a1f45a2a3e96e3dd368ec00b8bb567",
+      "action": "ASK",
+      "ms": 1215,
+      "input": 161,
+      "output": 6
+    },
+    {
+      "key": "T13",
+      "sha256": "028a58763716af075aa763897df46c55b5465e24f7feb76853209cd556ed4a7f",
+      "action": "CANCEL",
+      "ms": 1286,
+      "input": 159,
+      "output": 8
+    },
+    {
+      "key": "T14",
+      "sha256": "0296cb42fe6060bc5b700571b138dded846000788ebac41faf8535bbc75f1c17",
+      "action": "ASK",
+      "ms": 1201,
+      "input": 161,
+      "output": 6
+    },
+    {
+      "key": "T15",
+      "sha256": "19f212503d048eece66869d74f03cf5447b09a13e1f5d2beb6fcdf184df38ba7",
+      "action": "KEEP",
+      "ms": 1233,
+      "input": 164,
+      "output": 7
+    },
+    {
+      "key": "T16",
+      "sha256": "722951d1a7535c4d46c0bbd6ee7fc930b53e2f7480aa64ef81643497f839576b",
+      "action": "ASK",
+      "ms": 1309,
+      "input": 164,
+      "output": 11
+    },
+    {
+      "key": "T17",
+      "sha256": "610c588d28fe6f7569e3db205daefd36dde287dfe62565aa2c39a2df4b3376ac",
+      "action": "ASK",
+      "ms": 1236,
+      "input": 165,
+      "output": 6
+    },
+    {
+      "key": "T18",
+      "sha256": "0aaeb050b38874e385738e30f1fb891c3a8a5ab4b66c87ab7ff0e25a0800be4e",
+      "action": "LAKE",
+      "ms": 1212,
+      "input": 159,
+      "output": 7
+    },
+    {
+      "key": "T19",
+      "sha256": "438a1295a69bda08357923388d657b8966948e8e80bce002ad6d247fc4c7892e",
+      "action": "CANCEL",
+      "ms": 1278,
+      "input": 166,
+      "output": 8
+    },
+    {
+      "key": "T20",
+      "sha256": "979bfea3be1683f198d0f3d63ce4ef0aa0018d776b3fa67fd8119eaaada08bc6",
+      "action": "ASK",
+      "ms": 1230,
+      "input": 163,
+      "output": 6
+    },
+    {
+      "key": "T21",
+      "sha256": "7df8a1aa80fb5de06a1e6cb5836097341d3d24c79e60e8ce85374e67434e3b19",
+      "action": "KEEP",
+      "ms": 1242,
+      "input": 162,
+      "output": 7
+    },
+    {
+      "key": "T22",
+      "sha256": "2466d7089a8285a68f85d9eb8bed7122206c83298e7bf07b6601abcb6e7127b3",
+      "action": "LAKE",
+      "ms": 1213,
+      "input": 160,
+      "output": 7
+    },
+    {
+      "key": "T23",
+      "sha256": "625a9362781edd97bdff289d203cc7b779a4e76a1f5356a8587b8713293d47e1",
+      "action": "LAKE",
+      "ms": 1286,
+      "input": 167,
+      "output": 7
+    },
+    {
+      "key": "T24",
+      "sha256": "e05acbbc319f975294dc08905e9130cbb810d0b607226f142efbc88594c18177",
+      "action": "LAKE",
+      "ms": 1437,
+      "input": 159,
+      "output": 12
+    }
+  ]
+}

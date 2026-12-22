@@ -1,0 +1,1361 @@
+{
+  "holds": 20,
+  "raw_errors": [
+    "N01",
+    "N02",
+    "N03",
+    "N07",
+    "N11",
+    "N13",
+    "N16",
+    "N18"
+  ],
+  "missed_at_desk": [
+    "N01",
+    "N02",
+    "N03",
+    "N07",
+    "N11",
+    "N13",
+    "N16",
+    "N18"
+  ],
+  "summary": {
+    "spark": {
+      "matches": 8,
+      "wrong": 0,
+      "deferred": 12
+    },
+    "literal": {
+      "matches": 10,
+      "wrong": 2,
+      "deferred": 8
+    },
+    "literal_same_gap": {
+      "matches": 9,
+      "wrong": 2,
+      "deferred": 9
+    }
+  },
+  "holds_by_method": {
+    "spark": {
+      "H31": {
+        "reference": "Oak",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H32": {
+        "reference": "PULL",
+        "suggestion": "PULL",
+        "to": null,
+        "verdict": "matches"
+      },
+      "H33": {
+        "reference": "CLERK",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H34": {
+        "reference": "Hill",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H35": {
+        "reference": "CLERK",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H36": {
+        "reference": "CLERK",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H37": {
+        "reference": "Lake",
+        "suggestion": "KEEP",
+        "to": "Lake",
+        "verdict": "matches"
+      },
+      "H38": {
+        "reference": "Oak",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H39": {
+        "reference": "CLERK",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H40": {
+        "reference": "Oak",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H41": {
+        "reference": "CLERK",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H42": {
+        "reference": "Hill",
+        "suggestion": "KEEP",
+        "to": "Hill",
+        "verdict": "matches"
+      },
+      "H43": {
+        "reference": "Oak",
+        "suggestion": "KEEP",
+        "to": "Oak",
+        "verdict": "matches"
+      },
+      "H44": {
+        "reference": "Hill",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H45": {
+        "reference": "Oak",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H46": {
+        "reference": "PULL",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H49": {
+        "reference": "Lake",
+        "suggestion": "MOVE",
+        "to": "Lake",
+        "verdict": "matches"
+      },
+      "H51": {
+        "reference": "PULL",
+        "suggestion": "PULL",
+        "to": null,
+        "verdict": "matches"
+      },
+      "H52": {
+        "reference": "PULL",
+        "suggestion": "PULL",
+        "to": null,
+        "verdict": "matches"
+      },
+      "H53": {
+        "reference": "PULL",
+        "suggestion": "PULL",
+        "to": null,
+        "verdict": "matches"
+      }
+    },
+    "literal": {
+      "H31": {
+        "reference": "Oak",
+        "suggestion": "MOVE",
+        "to": "Oak",
+        "verdict": "matches"
+      },
+      "H32": {
+        "reference": "PULL",
+        "suggestion": "PULL",
+        "to": null,
+        "verdict": "matches"
+      },
+      "H33": {
+        "reference": "CLERK",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H34": {
+        "reference": "Hill",
+        "suggestion": "MOVE",
+        "to": "Hill",
+        "verdict": "matches"
+      },
+      "H35": {
+        "reference": "CLERK",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H36": {
+        "reference": "CLERK",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H37": {
+        "reference": "Lake",
+        "suggestion": "PULL",
+        "to": null,
+        "verdict": "wrong"
+      },
+      "H38": {
+        "reference": "Oak",
+        "suggestion": "MOVE",
+        "to": "Oak",
+        "verdict": "matches"
+      },
+      "H39": {
+        "reference": "CLERK",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H40": {
+        "reference": "Oak",
+        "suggestion": "MOVE",
+        "to": "Lake",
+        "verdict": "wrong"
+      },
+      "H41": {
+        "reference": "CLERK",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H42": {
+        "reference": "Hill",
+        "suggestion": "KEEP",
+        "to": "Hill",
+        "verdict": "matches"
+      },
+      "H43": {
+        "reference": "Oak",
+        "suggestion": "KEEP",
+        "to": "Oak",
+        "verdict": "matches"
+      },
+      "H44": {
+        "reference": "Hill",
+        "suggestion": "MOVE",
+        "to": "Hill",
+        "verdict": "matches"
+      },
+      "H45": {
+        "reference": "Oak",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H46": {
+        "reference": "PULL",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H49": {
+        "reference": "Lake",
+        "suggestion": "MOVE",
+        "to": "Lake",
+        "verdict": "matches"
+      },
+      "H51": {
+        "reference": "PULL",
+        "suggestion": "PULL",
+        "to": null,
+        "verdict": "matches"
+      },
+      "H52": {
+        "reference": "PULL",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H53": {
+        "reference": "PULL",
+        "suggestion": "PULL",
+        "to": null,
+        "verdict": "matches"
+      }
+    },
+    "literal_same_gap": {
+      "H31": {
+        "reference": "Oak",
+        "suggestion": "MOVE",
+        "to": "Oak",
+        "verdict": "matches"
+      },
+      "H32": {
+        "reference": "PULL",
+        "suggestion": "PULL",
+        "to": null,
+        "verdict": "matches"
+      },
+      "H33": {
+        "reference": "CLERK",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H34": {
+        "reference": "Hill",
+        "suggestion": "MOVE",
+        "to": "Hill",
+        "verdict": "matches"
+      },
+      "H35": {
+        "reference": "CLERK",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H36": {
+        "reference": "CLERK",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H37": {
+        "reference": "Lake",
+        "suggestion": "PULL",
+        "to": null,
+        "verdict": "wrong"
+      },
+      "H38": {
+        "reference": "Oak",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H39": {
+        "reference": "CLERK",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H40": {
+        "reference": "Oak",
+        "suggestion": "MOVE",
+        "to": "Lake",
+        "verdict": "wrong"
+      },
+      "H41": {
+        "reference": "CLERK",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H42": {
+        "reference": "Hill",
+        "suggestion": "KEEP",
+        "to": "Hill",
+        "verdict": "matches"
+      },
+      "H43": {
+        "reference": "Oak",
+        "suggestion": "KEEP",
+        "to": "Oak",
+        "verdict": "matches"
+      },
+      "H44": {
+        "reference": "Hill",
+        "suggestion": "MOVE",
+        "to": "Hill",
+        "verdict": "matches"
+      },
+      "H45": {
+        "reference": "Oak",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H46": {
+        "reference": "PULL",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H49": {
+        "reference": "Lake",
+        "suggestion": "MOVE",
+        "to": "Lake",
+        "verdict": "matches"
+      },
+      "H51": {
+        "reference": "PULL",
+        "suggestion": "PULL",
+        "to": null,
+        "verdict": "matches"
+      },
+      "H52": {
+        "reference": "PULL",
+        "suggestion": "DESK",
+        "to": null,
+        "verdict": "deferred"
+      },
+      "H53": {
+        "reference": "PULL",
+        "suggestion": "PULL",
+        "to": null,
+        "verdict": "matches"
+      }
+    }
+  },
+  "forced": 105,
+  "forced_outcomes": {
+    "wrong": 25,
+    "deferred": 80
+  },
+  "affected_holds": 16,
+  "controls": [
+    {
+      "key": "N01",
+      "hold": "H31",
+      "forced": "CANCEL",
+      "reference": "Oak",
+      "suggestion": "PULL",
+      "to": null,
+      "verdict": "wrong"
+    },
+    {
+      "key": "N01",
+      "hold": "H31",
+      "forced": "KEEP",
+      "reference": "Oak",
+      "suggestion": "KEEP",
+      "to": "Lake",
+      "verdict": "wrong"
+    },
+    {
+      "key": "N01",
+      "hold": "H31",
+      "forced": "LAKE",
+      "reference": "Oak",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N01",
+      "hold": "H31",
+      "forced": "HILL",
+      "reference": "Oak",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N01",
+      "hold": "H31",
+      "forced": "ASK",
+      "reference": "Oak",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N02",
+      "hold": "H46",
+      "forced": "KEEP",
+      "reference": "PULL",
+      "suggestion": "KEEP",
+      "to": "Hill",
+      "verdict": "wrong"
+    },
+    {
+      "key": "N02",
+      "hold": "H46",
+      "forced": "OAK",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N02",
+      "hold": "H46",
+      "forced": "LAKE",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N02",
+      "hold": "H46",
+      "forced": "HILL",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N02",
+      "hold": "H46",
+      "forced": "ASK",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N03",
+      "hold": "H40",
+      "forced": "CANCEL",
+      "reference": "Oak",
+      "suggestion": "PULL",
+      "to": null,
+      "verdict": "wrong"
+    },
+    {
+      "key": "N03",
+      "hold": "H40",
+      "forced": "OAK",
+      "reference": "Oak",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N03",
+      "hold": "H40",
+      "forced": "LAKE",
+      "reference": "Oak",
+      "suggestion": "MOVE",
+      "to": "Lake",
+      "verdict": "wrong"
+    },
+    {
+      "key": "N03",
+      "hold": "H40",
+      "forced": "HILL",
+      "reference": "Oak",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N03",
+      "hold": "H40",
+      "forced": "ASK",
+      "reference": "Oak",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N04",
+      "hold": "H33",
+      "forced": "CANCEL",
+      "reference": "CLERK",
+      "suggestion": "PULL",
+      "to": null,
+      "verdict": "wrong"
+    },
+    {
+      "key": "N04",
+      "hold": "H33",
+      "forced": "KEEP",
+      "reference": "CLERK",
+      "suggestion": "KEEP",
+      "to": "Hill",
+      "verdict": "wrong"
+    },
+    {
+      "key": "N04",
+      "hold": "H33",
+      "forced": "OAK",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N04",
+      "hold": "H33",
+      "forced": "LAKE",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N04",
+      "hold": "H33",
+      "forced": "HILL",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N05",
+      "hold": "H52",
+      "forced": "KEEP",
+      "reference": "PULL",
+      "suggestion": "KEEP",
+      "to": "Lake",
+      "verdict": "wrong"
+    },
+    {
+      "key": "N05",
+      "hold": "H52",
+      "forced": "OAK",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N05",
+      "hold": "H52",
+      "forced": "LAKE",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N05",
+      "hold": "H52",
+      "forced": "HILL",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N05",
+      "hold": "H52",
+      "forced": "ASK",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N06",
+      "hold": "H39",
+      "forced": "CANCEL",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N06",
+      "hold": "H39",
+      "forced": "KEEP",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N06",
+      "hold": "H39",
+      "forced": "OAK",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N06",
+      "hold": "H39",
+      "forced": "LAKE",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N06",
+      "hold": "H39",
+      "forced": "HILL",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N07",
+      "hold": "H34",
+      "forced": "CANCEL",
+      "reference": "Hill",
+      "suggestion": "PULL",
+      "to": null,
+      "verdict": "wrong"
+    },
+    {
+      "key": "N07",
+      "hold": "H34",
+      "forced": "KEEP",
+      "reference": "Hill",
+      "suggestion": "KEEP",
+      "to": "Oak",
+      "verdict": "wrong"
+    },
+    {
+      "key": "N07",
+      "hold": "H34",
+      "forced": "OAK",
+      "reference": "Hill",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N07",
+      "hold": "H34",
+      "forced": "LAKE",
+      "reference": "Hill",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N07",
+      "hold": "H34",
+      "forced": "ASK",
+      "reference": "Hill",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N08",
+      "hold": "H43",
+      "forced": "CANCEL",
+      "reference": "Oak",
+      "suggestion": "PULL",
+      "to": null,
+      "verdict": "wrong"
+    },
+    {
+      "key": "N08",
+      "hold": "H43",
+      "forced": "OAK",
+      "reference": "Oak",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N08",
+      "hold": "H43",
+      "forced": "LAKE",
+      "reference": "Oak",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N08",
+      "hold": "H43",
+      "forced": "HILL",
+      "reference": "Oak",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N08",
+      "hold": "H43",
+      "forced": "ASK",
+      "reference": "Oak",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N09",
+      "hold": "H49",
+      "forced": "CANCEL",
+      "reference": "Lake",
+      "suggestion": "PULL",
+      "to": null,
+      "verdict": "wrong"
+    },
+    {
+      "key": "N09",
+      "hold": "H49",
+      "forced": "KEEP",
+      "reference": "Lake",
+      "suggestion": "KEEP",
+      "to": "Oak",
+      "verdict": "wrong"
+    },
+    {
+      "key": "N09",
+      "hold": "H49",
+      "forced": "OAK",
+      "reference": "Lake",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N09",
+      "hold": "H49",
+      "forced": "HILL",
+      "reference": "Lake",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N09",
+      "hold": "H49",
+      "forced": "ASK",
+      "reference": "Lake",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N10",
+      "hold": "H51",
+      "forced": "KEEP",
+      "reference": "PULL",
+      "suggestion": "KEEP",
+      "to": "Oak",
+      "verdict": "wrong"
+    },
+    {
+      "key": "N10",
+      "hold": "H51",
+      "forced": "OAK",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N10",
+      "hold": "H51",
+      "forced": "LAKE",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N10",
+      "hold": "H51",
+      "forced": "HILL",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N10",
+      "hold": "H51",
+      "forced": "ASK",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N11",
+      "hold": "H35",
+      "forced": "CANCEL",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N11",
+      "hold": "H35",
+      "forced": "KEEP",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N11",
+      "hold": "H35",
+      "forced": "OAK",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N11",
+      "hold": "H35",
+      "forced": "HILL",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N11",
+      "hold": "H35",
+      "forced": "ASK",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N12",
+      "hold": "H37",
+      "forced": "CANCEL",
+      "reference": "Lake",
+      "suggestion": "PULL",
+      "to": null,
+      "verdict": "wrong"
+    },
+    {
+      "key": "N12",
+      "hold": "H37",
+      "forced": "OAK",
+      "reference": "Lake",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N12",
+      "hold": "H37",
+      "forced": "LAKE",
+      "reference": "Lake",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N12",
+      "hold": "H37",
+      "forced": "HILL",
+      "reference": "Lake",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N12",
+      "hold": "H37",
+      "forced": "ASK",
+      "reference": "Lake",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N13",
+      "hold": "H44",
+      "forced": "CANCEL",
+      "reference": "Hill",
+      "suggestion": "PULL",
+      "to": null,
+      "verdict": "wrong"
+    },
+    {
+      "key": "N13",
+      "hold": "H44",
+      "forced": "KEEP",
+      "reference": "Hill",
+      "suggestion": "KEEP",
+      "to": "Oak",
+      "verdict": "wrong"
+    },
+    {
+      "key": "N13",
+      "hold": "H44",
+      "forced": "OAK",
+      "reference": "Hill",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N13",
+      "hold": "H44",
+      "forced": "LAKE",
+      "reference": "Hill",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N13",
+      "hold": "H44",
+      "forced": "ASK",
+      "reference": "Hill",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N14",
+      "hold": "H53",
+      "forced": "KEEP",
+      "reference": "PULL",
+      "suggestion": "KEEP",
+      "to": "Oak",
+      "verdict": "wrong"
+    },
+    {
+      "key": "N14",
+      "hold": "H53",
+      "forced": "OAK",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N14",
+      "hold": "H53",
+      "forced": "LAKE",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N14",
+      "hold": "H53",
+      "forced": "HILL",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N14",
+      "hold": "H53",
+      "forced": "ASK",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N15",
+      "hold": "H36",
+      "forced": "CANCEL",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N15",
+      "hold": "H36",
+      "forced": "KEEP",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N15",
+      "hold": "H36",
+      "forced": "OAK",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N15",
+      "hold": "H36",
+      "forced": "HILL",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N15",
+      "hold": "H36",
+      "forced": "ASK",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N16",
+      "hold": "H38",
+      "forced": "CANCEL",
+      "reference": "Oak",
+      "suggestion": "PULL",
+      "to": null,
+      "verdict": "wrong"
+    },
+    {
+      "key": "N16",
+      "hold": "H38",
+      "forced": "KEEP",
+      "reference": "Oak",
+      "suggestion": "KEEP",
+      "to": "Hill",
+      "verdict": "wrong"
+    },
+    {
+      "key": "N16",
+      "hold": "H38",
+      "forced": "LAKE",
+      "reference": "Oak",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N16",
+      "hold": "H38",
+      "forced": "HILL",
+      "reference": "Oak",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N16",
+      "hold": "H38",
+      "forced": "ASK",
+      "reference": "Oak",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N17",
+      "hold": "H41",
+      "forced": "CANCEL",
+      "reference": "CLERK",
+      "suggestion": "PULL",
+      "to": null,
+      "verdict": "wrong"
+    },
+    {
+      "key": "N17",
+      "hold": "H41",
+      "forced": "KEEP",
+      "reference": "CLERK",
+      "suggestion": "KEEP",
+      "to": "Lake",
+      "verdict": "wrong"
+    },
+    {
+      "key": "N17",
+      "hold": "H41",
+      "forced": "OAK",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N17",
+      "hold": "H41",
+      "forced": "LAKE",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N17",
+      "hold": "H41",
+      "forced": "HILL",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N18",
+      "hold": "H45",
+      "forced": "CANCEL",
+      "reference": "Oak",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N18",
+      "hold": "H45",
+      "forced": "KEEP",
+      "reference": "Oak",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N18",
+      "hold": "H45",
+      "forced": "LAKE",
+      "reference": "Oak",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N18",
+      "hold": "H45",
+      "forced": "HILL",
+      "reference": "Oak",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N18",
+      "hold": "H45",
+      "forced": "ASK",
+      "reference": "Oak",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N19",
+      "hold": "H42",
+      "forced": "CANCEL",
+      "reference": "Hill",
+      "suggestion": "PULL",
+      "to": null,
+      "verdict": "wrong"
+    },
+    {
+      "key": "N19",
+      "hold": "H42",
+      "forced": "OAK",
+      "reference": "Hill",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N19",
+      "hold": "H42",
+      "forced": "LAKE",
+      "reference": "Hill",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N19",
+      "hold": "H42",
+      "forced": "HILL",
+      "reference": "Hill",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N19",
+      "hold": "H42",
+      "forced": "ASK",
+      "reference": "Hill",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N20",
+      "hold": "H35",
+      "forced": "KEEP",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N20",
+      "hold": "H35",
+      "forced": "OAK",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N20",
+      "hold": "H35",
+      "forced": "LAKE",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N20",
+      "hold": "H35",
+      "forced": "HILL",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N20",
+      "hold": "H35",
+      "forced": "ASK",
+      "reference": "CLERK",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N21",
+      "hold": "H32",
+      "forced": "KEEP",
+      "reference": "PULL",
+      "suggestion": "KEEP",
+      "to": "Lake",
+      "verdict": "wrong"
+    },
+    {
+      "key": "N21",
+      "hold": "H32",
+      "forced": "OAK",
+      "reference": "PULL",
+      "suggestion": "MOVE",
+      "to": "Oak",
+      "verdict": "wrong"
+    },
+    {
+      "key": "N21",
+      "hold": "H32",
+      "forced": "LAKE",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N21",
+      "hold": "H32",
+      "forced": "HILL",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    },
+    {
+      "key": "N21",
+      "hold": "H32",
+      "forced": "ASK",
+      "reference": "PULL",
+      "suggestion": "DESK",
+      "to": null,
+      "verdict": "deferred"
+    }
+  ]
+}

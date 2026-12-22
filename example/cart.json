@@ -1,0 +1,182 @@
+{
+  "route": "R4",
+  "from": "Central",
+  "loaded": "12:00",
+  "asOf": "15:40",
+  "departure": "16:00",
+  "stops": [
+    "Lake",
+    "Oak",
+    "Hill"
+  ],
+  "copies": [
+    {
+      "hold": "H31",
+      "barcode": "025174",
+      "title": "Pines in Winter",
+      "edition": "Hardback",
+      "bin": "Lake"
+    },
+    {
+      "hold": "H32",
+      "barcode": "025147",
+      "title": "Pines in Winter",
+      "edition": "Large print",
+      "bin": "Lake"
+    },
+    {
+      "hold": "H33",
+      "barcode": "318280",
+      "title": "Clay and Current",
+      "edition": "2nd ed.",
+      "bin": "Hill"
+    },
+    {
+      "hold": "H34",
+      "barcode": "450209",
+      "title": "Orchids of the Jetty",
+      "edition": "Hardback",
+      "bin": "Oak"
+    },
+    {
+      "hold": "H35",
+      "barcode": "610872",
+      "title": "Paper Streets",
+      "edition": "Paperback",
+      "bin": "Hill"
+    },
+    {
+      "hold": "H36",
+      "barcode": "328174",
+      "title": "The Spare Chair",
+      "edition": "Audio CD",
+      "bin": "Oak"
+    },
+    {
+      "hold": "H37",
+      "barcode": "803275",
+      "title": "Only on a Tuesday",
+      "edition": "Hardback",
+      "bin": "Lake"
+    },
+    {
+      "hold": "H38",
+      "barcode": "975903",
+      "title": "A Pass for the Ferry",
+      "edition": "Paperback",
+      "bin": "Hill"
+    },
+    {
+      "hold": "H39",
+      "barcode": "063110",
+      "title": "A Pass for the Ferry",
+      "edition": "Audio CD",
+      "bin": "Hill"
+    },
+    {
+      "hold": "H40",
+      "barcode": "388170",
+      "title": "Paper Streets",
+      "edition": "Large print",
+      "bin": "Oak"
+    },
+    {
+      "hold": "H41",
+      "barcode": "441002",
+      "title": "Out of Season",
+      "edition": "Bilingual",
+      "bin": "Lake"
+    },
+    {
+      "hold": "H42",
+      "barcode": "665107",
+      "title": "The Kite Atlas",
+      "edition": "Map pack",
+      "bin": "Hill"
+    },
+    {
+      "hold": "H43",
+      "barcode": "590206",
+      "title": "Night at the Weir",
+      "edition": "Paperback",
+      "bin": "Oak"
+    },
+    {
+      "hold": "H44",
+      "barcode": "128810",
+      "title": "Four Quiet Stops",
+      "edition": "Hardback",
+      "bin": "Oak"
+    },
+    {
+      "hold": "H45",
+      "barcode": "541202",
+      "title": "Drawn From Memory",
+      "edition": "Workbook",
+      "bin": "Lake"
+    },
+    {
+      "hold": "H46",
+      "barcode": "020513",
+      "title": "At the Kiln",
+      "edition": "1st ed.",
+      "bin": "Hill"
+    },
+    {
+      "hold": "H47",
+      "barcode": "975931",
+      "title": "A Pass for the Ferry",
+      "edition": "Paperback",
+      "bin": "Oak"
+    },
+    {
+      "hold": "H48",
+      "barcode": "441003",
+      "title": "Out of Season",
+      "edition": "Large print",
+      "bin": "Hill"
+    },
+    {
+      "hold": "H49",
+      "barcode": "760215",
+      "title": "Canopy Index",
+      "edition": "Hardback",
+      "bin": "Oak"
+    },
+    {
+      "hold": "H50",
+      "barcode": "312098",
+      "title": "Mint Tea Almanac",
+      "edition": "Paperback",
+      "bin": "Lake"
+    },
+    {
+      "hold": "H51",
+      "barcode": "800719",
+      "title": "When the Lock Turns",
+      "edition": "Hardback",
+      "bin": "Oak"
+    },
+    {
+      "hold": "H52",
+      "barcode": "038790",
+      "title": "South Pier",
+      "edition": "Paperback",
+      "bin": "Lake"
+    },
+    {
+      "hold": "H53",
+      "barcode": "610824",
+      "title": "Paper Streets",
+      "edition": "Paperback",
+      "bin": "Oak"
+    },
+    {
+      "hold": "H54",
+      "barcode": "408193",
+      "title": "Walking to the Market",
+      "edition": "Paperback",
+      "bin": "Hill"
+    }
+  ]
+}

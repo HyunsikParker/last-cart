@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "script": "reconcile.py",
+  "operations": {
+    "dispatch": {
+      "description": "Cross-check one courier cart against pickup notes. Write a scan desk and a paper trail.",
+      "function": "dispatch",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "cart": {
+            "type": "string",
+            "enum": [
+              "cart.json"
+            ]
+          },
+          "notes": {
+            "type": "string",
+            "enum": [
+              "notes.json"
+            ]
+          },
+          "votes": {
+            "type": "string",
+            "enum": [
+              "votes.json"
+            ]
+          },
+          "template": {
+            "type": "string",
+            "enum": [
+              "template.html"
+            ]
+          },
+          "html": {
+            "type": "string",
+            "enum": [
+              "desk.html"
+            ]
+          },
+          "csvfile": {
+            "type": "string",
+            "enum": [
+              "pick.csv"
+            ]
+          },
+          "record": {
+            "type": "string",
+            "enum": [
+              "packet.json"
+            ]
+          }
+        },
+        "required": [
+          "cart",
+          "notes",
+          "votes",
+          "template",
+          "html",
+          "csvfile",
+          "record"
+        ],
+        "additionalProperties": false
+      },
+      "args": [
+        {
+          "parameter": "cart",
+          "read": "json"
+        },
+        {
+          "parameter": "notes",
+          "read": "json"
+        },
+        {
+          "parameter": "votes",
+          "read": "json"
+        },
+        {
+          "parameter": "template",
+          "read": "text"
+        },
+        {
+          "parameter": "html"
+        },
+        {
+          "parameter": "csvfile"
+        },
+        {
+          "parameter": "record"
+        }
+      ],
+      "reads": [
+        "cart",
+        "notes",
+        "votes",
+        "template"
+      ],
+      "writes": [
+        "html",
+        "csvfile",
+        "record"
+      ],
+      "dependencies": [],
+      "tool": "op_last_cart_dispatch",
+      "summary_fields": [
+        "copies",
+        "notes",
+        "desk"
+      ]
+    }
+  }
+}
