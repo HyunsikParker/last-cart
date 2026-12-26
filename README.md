@@ -29,6 +29,8 @@ The test plan called for at least 16 correct labels on 21 cart notes and 18 on 2
 
 Spark missed all eight Oak and Hill requests in the separate test. On the cart, memory pressure stopped the first run after 15 replies. The restart kept those replies, marked N16 unread and handled the remaining 29 messages. That gap counts as a miss. [Trace](evidence/trace.json) · [Class totals and errors](evidence/audit.json)
 
+Open **Reading log** in the walkthrough to check each note against the answer key. Spark labeled 20 of 21 cart notes and all 24 notes in the separate test. The literal rules labeled all 45. Select **Show only notes with a miss** to see where either method went wrong.
+
 ## Which suggestions would a clerk have to catch?
 
 This follow-up check compares the suggestions for 20 holds with messages. Four other books stayed on their original routes. Both methods use the same checks on conflicting notes, formats and destinations. A match means the proposed pull or final stop agrees with the answer key. A second note or a format mismatch requires desk review.

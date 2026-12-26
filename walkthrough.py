@@ -8,6 +8,7 @@ from html import escape as esc
 from pathlib import Path
 
 import prepare
+import readings
 
 ROOT = Path(__file__).resolve().parent
 PROOF = ROOT / "evidence"
@@ -65,6 +66,52 @@ code{font:16px var(--mono);overflow-wrap:anywhere}
 .after{margin-top:21px;max-width:85ch}
 @media(max-width:740px){nav{padding:14px 4%}main{width:100%}h3{font-size:14px}blockquote{font-size:22px}article{padding-top:24px}body,.lead{font-size:17px}th,td{font-size:15px;padding:10px}footer{font-size:12px}}
 @media print{nav{display:none}section{break-before:page}section:first-child{break-before:auto}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}th,td{padding:7px 10px;font-size:14px}header{color:var(--ink);background:none}.tab{overflow:visible}}
+nav a{display:inline-flex;align-items:center;min-height:32px}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+::selection{background:var(--green);color:var(--sheet)}
+.coverage{width:min(100%,680px);margin-block:19px 24px}
+.coverage th,.coverage td{text-align:right;background:transparent;padding:10px 12px}
+.coverage th:first-child{text-align:left;white-space:normal}
+.coverage th b{display:inline-block;width:7.4em;font-weight:600}
+.coverage th span{font-weight:400;color:var(--muted)}
+.coverage thead th{background:var(--light)}
+.coverage td{font:17px var(--mono)}
+#step6 .note p,.keyline{margin-top:13px;max-width:72ch}
+.keyline{margin-block:19px}
+.ledger{border-bottom:1px solid var(--line)}
+.ledger details{border-top:1px solid var(--line)}
+.ledger summary{padding:13px 4px;cursor:pointer;color:var(--green);font-weight:630}
+.ledger summary:hover,.ledger label:hover{text-decoration:underline;text-underline-offset:.22em}
+.ledger ol{list-style:none;padding:0;margin:0}
+.ledger input{width:19px;height:19px;vertical-align:middle;accent-color:var(--green);margin:0 10px 0 5px}
+.ledger label{display:inline-block;vertical-align:middle;cursor:pointer;padding:12px 0;font-size:16px;max-width:calc(100% - 40px)}
+.ledger input:checked ~ ol .agreed{display:none}
+.ledger li{display:grid;grid-template-columns:1fr 300px;gap:16px;padding:15px 5px;border-top:1px solid var(--line);align-items:center}
+.ledger li b{margin-right:6px;font:600 15px var(--mono);color:var(--muted)}
+.answers{display:grid;grid-template-columns:repeat(3,1fr);font:16px var(--mono)}
+.answers span{padding:6px 7px;display:grid;align-content:start;gap:3px}
+.answers small{font:14px/1.25 system-ui,sans-serif;color:var(--muted)}
+.answers .miss,.answers .gap{color:var(--rust);background:var(--warm);font-weight:650}
+.answers .miss small,.answers .gap small{color:var(--rust)}
+.answers .miss:after,.answers .gap:after{content:"Miss";font:13px/1.25 system-ui,sans-serif}
+.answers .gap:after{content:"No reply"}
+@media(max-width:800px){
+.ledger li{grid-template-columns:minmax(0,1fr);gap:10px;font-size:16px}
+.answers{max-width:316px;font-size:15px}
+.answers span{padding:5px}
+}
+@media(max-width:520px){
+.coverage th,.coverage td{font-size:14px;padding:9px 4px}
+.coverage th b,.coverage th span{display:block;width:auto}
+.coverage th:first-child{width:45%}
+.ledger label{font-size:15px}
+#step6 .note{padding:15px 16px}
+nav{gap:5px 18px}
+}
+@media print{
+#step6 .ledger{display:none}
+#step6 .lead,.keyline,#step6 .note p{font-size:15px}
+}
 """
 
 
@@ -156,8 +203,11 @@ def walkthrough(folder):
                        "Spark missed 8 of 21 notes, including one interrupted response. The sheet flagged all eight for desk review. On N12, Spark said KEEP. The literal rules would have pulled the book.",
                        source(notes["N12"]) + post,
                        "inspection.py · controlled label substitutions, not observed error rates"))
+    pages.append(panel(6, "Reading log", "Spark labeled 44 of 45 notes",
+                       "Processed shows how many notes got a label. Exact shows how many labels matched the key. Both columns count all 21 cart notes, including N16.",
+                       readings.report(), "Recorded run · evidence/votes.jsonl and evidence/audit.json · Six labels in relay.mjs"))
     links = "".join(f'<a href="#step{n}">{s}</a>' for n, s in
-                    enumerate(("Input", "Late edit", "Spark", "Replay", "Mistakes"), 1))
+                    enumerate(("Input", "Late edit", "Spark", "Replay", "Mistakes", "Reading log"), 1))
     report = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
